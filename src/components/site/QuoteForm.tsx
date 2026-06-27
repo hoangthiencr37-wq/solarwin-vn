@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { toast } from "sonner";
 import { z } from "zod";
 import { CheckCircle2, Send } from "lucide-react";
@@ -11,12 +11,51 @@ const schema = z.object({
     .regex(/^[0-9+\s().-]{8,15}$/, "Số điện thoại không hợp lệ"),
   address: z.string().trim().min(3, "Vui lòng nhập địa chỉ").max(200),
   bill: z.string().trim().max(50).optional(),
-  need: z.string().trim().max(500).optional(),
+  need: z.string().trim().max(50),
+  note: z.string().trim().max(1000).optional(),
 });
 
 export function QuoteForm() {
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
+
+  const [bill, setBill] = useState("");
+  const [need, setNeed] = useState("ho-gia-dinh");
+  const [note, setNote] = useState("");
+
+  useEffect(() => {
+    const handleApply = (e: Event) => {
+      const customEvent = e as CustomEvent;
+      const {
+        bill: calculatedBill,
+        customerType,
+        systemType,
+        sizeKwp,
+        panelCount,
+        costEstimate,
+      } = customEvent.detail;
+
+      setBill(calculatedBill.toLocaleString("vi-VN") + " đ");
+
+      if (customerType === "business") {
+        setNeed("doanh-nghiep");
+      } else if (systemType === "hybrid") {
+        setNeed("pin-luu-tru");
+      } else {
+        setNeed("ho-gia-dinh");
+      }
+
+      const typeText = systemType === "hybrid" ? "Hybrid (có lưu trữ)" : "Hòa lưới (không lưu trữ)";
+      setNote(
+        `Đã tính toán từ công cụ:\n- Giải pháp đề xuất: Hệ ${typeText}\n- Công suất: ${sizeKwp} kWp (${panelCount} tấm pin 580Wp)\n- Chi phí dự kiến: ${costEstimate}`
+      );
+    };
+
+    window.addEventListener("solar-calculator-apply", handleApply);
+    return () => {
+      window.removeEventListener("solar-calculator-apply", handleApply);
+    };
+  }, []);
 
   const submit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -33,6 +72,9 @@ export function QuoteForm() {
       setDone(true);
       toast.success("Đã gửi yêu cầu! Solar Win sẽ liên hệ trong 15 phút.");
       (e.target as HTMLFormElement).reset();
+      setBill("");
+      setNeed("ho-gia-dinh");
+      setNote("");
     }, 900);
   };
 
@@ -68,7 +110,7 @@ export function QuoteForm() {
 
           <form
             onSubmit={submit}
-            className="lg:col-span-3 p-6 lg:p-10 rounded-3xl bg-card border border-border shadow-elevated"
+            className="lg:col-span-3 p-6 lg:p-10 rounded-3xl bg-card border border-border shadow-elevated space-y-4"
           >
             <div className="grid sm:grid-cols-2 gap-4">
               <Field label="Họ và tên *" name="name" placeholder="Nguyễn Văn A" />
@@ -79,11 +121,19 @@ export function QuoteForm() {
                 placeholder="Phường, Thành phố Vinh"
                 className="sm:col-span-2"
               />
-              <Field label="Tiền điện hàng tháng" name="bill" placeholder="VD: 2.000.000đ" />
+              <Field
+                label="Tiền điện hàng tháng"
+                name="bill"
+                placeholder="VD: 2.000.000đ"
+                value={bill}
+                onChange={(e) => setBill(e.target.value)}
+              />
               <div>
                 <label className="block text-sm font-semibold mb-2">Nhu cầu lắp đặt</label>
                 <select
                   name="need"
+                  value={need}
+                  onChange={(e) => setNeed(e.target.value)}
                   className="w-full h-12 px-4 rounded-xl border border-border bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
                 >
                   <option value="ho-gia-dinh">Hộ gia đình</option>
@@ -95,10 +145,21 @@ export function QuoteForm() {
               </div>
             </div>
 
+            <div>
+              <label className="block text-sm font-semibold mb-2">Lời nhắn / Yêu cầu thêm</label>
+              <textarea
+                name="note"
+                value={note}
+                onChange={(e) => setNote(e.target.value)}
+                placeholder="Nhập thêm ghi chú hoặc yêu cầu cụ thể của bạn..."
+                className="w-full h-24 p-4 rounded-xl border border-border bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition resize-none text-sm"
+              />
+            </div>
+
             <button
               type="submit"
               disabled={loading || done}
-              className="mt-6 w-full h-14 rounded-full bg-gradient-primary text-primary-foreground font-bold shadow-glow hover:scale-[1.02] disabled:opacity-70 disabled:cursor-not-allowed transition-transform flex items-center justify-center gap-2"
+              className="w-full h-14 rounded-full bg-gradient-primary text-primary-foreground font-bold shadow-glow hover:scale-[1.02] disabled:opacity-70 disabled:cursor-not-allowed transition-transform flex items-center justify-center gap-2 cursor-pointer"
             >
               {done ? (
                 <>
@@ -112,7 +173,7 @@ export function QuoteForm() {
                 </>
               )}
             </button>
-            <p className="mt-4 text-xs text-center text-muted-foreground">
+            <p className="text-xs text-center text-muted-foreground pt-1">
               Bằng việc gửi, bạn đồng ý cho Solar Win liên hệ tư vấn về dịch vụ.
             </p>
           </form>
@@ -128,12 +189,16 @@ function Field({
   type = "text",
   placeholder,
   className = "",
+  value,
+  onChange,
 }: {
   label: string;
   name: string;
   type?: string;
   placeholder?: string;
   className?: string;
+  value?: string;
+  onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }) {
   return (
     <div className={className}>
@@ -142,6 +207,8 @@ function Field({
         name={name}
         type={type}
         placeholder={placeholder}
+        value={value}
+        onChange={onChange}
         className="w-full h-12 px-4 rounded-xl border border-border bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
       />
     </div>

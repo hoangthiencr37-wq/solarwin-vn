@@ -8,6 +8,7 @@ import { Projects } from "@/components/site/Projects";
 import { Gallery } from "@/components/site/Gallery";
 import { WhyUs } from "@/components/site/WhyUs";
 import { Testimonials } from "@/components/site/Testimonials";
+import { SolarCalculator } from "@/components/site/SolarCalculator";
 import { QuoteForm } from "@/components/site/QuoteForm";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
@@ -84,6 +85,7 @@ function Index() {
         <Gallery />
         <WhyUs />
         <Testimonials />
+        <SolarCalculator />
         <QuoteForm />
         <Contact />
       </main>
