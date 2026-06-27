@@ -14,9 +14,9 @@ export function FloatingActions() {
         <button
           onClick={() => setShowZaloModal(true)}
           aria-label="Nhắn tin Zalo"
-          className="w-14 h-14 rounded-full bg-white shadow-elevated hover:scale-110 transition-transform flex items-center justify-center p-0.5 border border-border/40 cursor-pointer"
+          className="w-14 h-14 rounded-full shadow-elevated hover:scale-110 transition-transform flex items-center justify-center overflow-hidden cursor-pointer"
         >
-          <img src={zaloIcon} alt="Zalo" className="w-full h-full object-contain" />
+          <img src={zaloIcon} alt="Zalo" className="w-full h-full object-cover" />
         </button>
 
         {/* Facebook Button */}
@@ -25,9 +25,9 @@ export function FloatingActions() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Facebook Solar Win"
-          className="w-14 h-14 rounded-full bg-white shadow-elevated hover:scale-110 transition-transform flex items-center justify-center p-2.5 border border-border/40"
+          className="w-14 h-14 rounded-full shadow-elevated hover:scale-110 transition-transform flex items-center justify-center overflow-hidden"
         >
-          <img src={facebookLogo} alt="Facebook" className="w-full h-full object-contain" />
+          <img src={facebookLogo} alt="Facebook" className="w-full h-full object-cover" />
         </a>
 
         {/* Phone Call Button */}
