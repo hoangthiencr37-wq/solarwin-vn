@@ -1,6 +1,7 @@
+import { useSiteContent } from "@/lib/content/site";
 import { ShieldCheck, Users, Award, Headphones, Hammer } from "lucide-react";
 
-const reasons = [
+const base_reasons = [
   {
     icon: Users,
     title: "Đội ngũ kỹ sư giàu kinh nghiệm",
@@ -28,7 +29,7 @@ const reasons = [
   },
 ];
 
-const stats = [
+const base_stats = [
   { k: "500+", v: "Công trình hoàn thành" },
   { k: "12 MWp", v: "Tổng công suất lắp đặt" },
   { k: "98%", v: "Khách hàng hài lòng" },
@@ -36,6 +37,9 @@ const stats = [
 ];
 
 export function WhyUs() {
+  const cms = useSiteContent("WhyUs");
+  const reasons = cms.list("reasons", base_reasons);
+  const stats = cms.list("stats", base_stats);
   return (
     <section
       id="why"
@@ -47,10 +51,12 @@ export function WhyUs() {
       <div className="container mx-auto px-4 lg:px-8 relative">
         <div className="text-center max-w-2xl mx-auto">
           <span className="text-sm font-semibold text-solar uppercase tracking-wider">
-            Tại sao chọn Solar Win
+            {cms.text("text01", "Tại sao chọn Solar Win")}
           </span>
           <h2 className="mt-3 text-3xl lg:text-5xl font-bold">
-            5 lý do khách hàng <span className="text-gradient-sun">tin tưởng</span> chúng tôi
+            {cms.text("text02", "5 lý do khách hàng ")}
+            <span className="text-gradient-sun">{cms.text("text03", "tin tưởng")}</span>
+            {cms.text("text04", " chúng tôi")}
           </h2>
         </div>
 

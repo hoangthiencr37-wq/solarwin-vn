@@ -1,6 +1,7 @@
+import { useSiteContent } from "@/lib/content/site";
 import { Home, Factory, Battery, Zap, Wrench } from "lucide-react";
 
-const services = [
+const base_services = [
   {
     icon: Home,
     title: "Điện mặt trời hộ gia đình",
@@ -29,19 +30,25 @@ const services = [
 ];
 
 export function Services() {
+  const cms = useSiteContent("Services");
+  const services = cms.list("services", base_services);
   return (
     <section id="services" className="py-20 lg:py-28 bg-secondary/50">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">
-            Dịch vụ
+            {cms.text("text01", "Dịch vụ")}
           </span>
           <h2 className="mt-3 text-3xl lg:text-5xl font-bold">
-            Giải pháp <span className="text-gradient-sun">trọn gói</span> – một điểm đến
+            {cms.text("text02", "Giải pháp ")}
+            <span className="text-gradient-sun">{cms.text("text03", "trọn gói")}</span>
+            {cms.text("text04", " – một điểm đến")}
           </h2>
           <p className="mt-4 text-muted-foreground text-lg">
-            Từ tư vấn, thiết kế, thi công đến bảo trì – Solar Win đồng hành cùng bạn trọn vòng đời
-            hệ thống.
+            {cms.text(
+              "text05",
+              "Từ tư vấn, thiết kế, thi công đến bảo trì – Solar Win đồng hành cùng bạn trọn vòng đời hệ thống.",
+            )}
           </p>
         </div>
 
@@ -68,7 +75,7 @@ export function Services() {
                   {s.desc}
                 </p>
                 <div className="mt-6 text-sm font-semibold text-primary group-hover:text-solar transition-colors">
-                  Tìm hiểu thêm →
+                  {cms.text("text06", "Tìm hiểu thêm →")}
                 </div>
               </div>
             </article>

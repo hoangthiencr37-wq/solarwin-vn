@@ -1,0 +1,10 @@
+{
+  "accountId": "<company-account-id>",
+  "staging": {
+    "databaseId": "<staging-d1-id>",
+    "namespaceId": "<staging-kv-id>",
+    "accessIssuer": "https://<company-team>.cloudflareaccess.com",
+    "accessAudience": "<staging-application-aud>"
+  },
+  "production": null
+}

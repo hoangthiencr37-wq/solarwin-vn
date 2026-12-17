@@ -1,3 +1,4 @@
+import { useSiteContent } from "@/lib/content/site";
 import { useState, useEffect } from "react";
 import {
   Coins,
@@ -22,6 +23,7 @@ import {
 } from "recharts";
 
 export function SolarCalculator() {
+  const cms = useSiteContent("SolarCalculator");
   const [isMounted, setIsMounted] = useState(false);
   const [customerType, setCustomerType] = useState<"household" | "business">("household");
   const [monthlyBill, setMonthlyBill] = useState(3000000);
@@ -51,7 +53,7 @@ export function SolarCalculator() {
   const rawSizeKwp = (monthlyConsumptionKwh * offsetRatio) / generationPerKwpPerMonth;
   const recommendedSizeKwp = Math.max(
     customerType === "household" ? 3.0 : 10.0,
-    Math.round(rawSizeKwp * 10) / 10
+    Math.round(rawSizeKwp * 10) / 10,
   );
 
   const panelWattageWp = 580; // 580Wp standard panel
@@ -150,14 +152,17 @@ export function SolarCalculator() {
         <div className="text-center max-w-3xl mx-auto">
           <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white border border-border text-sm font-semibold text-primary uppercase tracking-wider shadow-sm">
             <Sparkles className="w-4 h-4 text-solar fill-solar" />
-            Công cụ trực quan
+            {cms.text("text01", "Công cụ trực quan")}
           </span>
           <h2 className="mt-4 text-3xl lg:text-5xl font-bold">
-            Tính Toán Tiết Kiệm <span className="text-gradient-sun">Điện Mặt Trời</span>
+            {cms.text("text02", "Tính Toán Tiết Kiệm ")}
+            <span className="text-gradient-sun">{cms.text("text03", "Điện Mặt Trời")}</span>
           </h2>
           <p className="mt-4 text-muted-foreground text-base lg:text-lg">
-            Ước tính công suất lắp đặt tối ưu, sản lượng điện tạo ra và dự báo tài chính tiết kiệm
-            trong 15 năm cho ngôi nhà hoặc doanh nghiệp của bạn tại Nghệ An.
+            {cms.text(
+              "text04",
+              "Ước tính công suất lắp đặt tối ưu, sản lượng điện tạo ra và dự báo tài chính tiết kiệm trong 15 năm cho ngôi nhà hoặc doanh nghiệp của bạn tại Nghệ An.",
+            )}
           </p>
         </div>
 
@@ -166,7 +171,7 @@ export function SolarCalculator() {
           <div className="lg:col-span-5 bg-card p-6 lg:p-8 rounded-3xl border border-border shadow-card space-y-6">
             <div>
               <label className="block text-sm font-bold mb-3 text-foreground/80">
-                1. Loại hình công trình
+                {cms.text("text05", "1. Loại hình công trình")}
               </label>
               <div className="grid grid-cols-2 gap-3">
                 <button
@@ -178,7 +183,7 @@ export function SolarCalculator() {
                       : "bg-background border-border text-muted-foreground hover:bg-secondary/50"
                   }`}
                 >
-                  🏡 Hộ gia đình
+                  {cms.text("text06", "🏡 Hộ gia đình")}
                 </button>
                 <button
                   type="button"
@@ -189,7 +194,7 @@ export function SolarCalculator() {
                       : "bg-background border-border text-muted-foreground hover:bg-secondary/50"
                   }`}
                 >
-                  🏭 Doanh nghiệp
+                  {cms.text("text07", "🏭 Doanh nghiệp")}
                 </button>
               </div>
             </div>
@@ -197,7 +202,7 @@ export function SolarCalculator() {
             <div>
               <div className="flex justify-between items-end mb-2">
                 <label className="block text-sm font-bold text-foreground/80">
-                  2. Tiền điện trung bình hàng tháng
+                  {cms.text("text08", "2. Tiền điện trung bình hàng tháng")}
                 </label>
                 <span className="text-lg font-extrabold text-primary">
                   {formatRawCurrency(monthlyBill)}
@@ -238,7 +243,7 @@ export function SolarCalculator() {
 
             <div>
               <label className="block text-sm font-bold mb-3 text-foreground/80">
-                3. Giải pháp lắp đặt đề xuất
+                {cms.text("text09", "3. Giải pháp lắp đặt đề xuất")}
               </label>
               <div className="space-y-3">
                 <div
@@ -258,14 +263,16 @@ export function SolarCalculator() {
                   />
                   <div>
                     <div className="font-bold text-sm flex items-center gap-1.5 text-foreground">
-                      Hệ Hybrid (Có pin lưu trữ Lithium)
+                      {cms.text("text10", "Hệ Hybrid (Có pin lưu trữ Lithium)")}
                       <span className="text-[10px] bg-primary/10 text-primary px-1.5 py-0.5 rounded-full">
-                        Khuyên dùng
+                        {cms.text("text11", "Khuyên dùng")}
                       </span>
                     </div>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Hoạt động ổn định cả khi mất điện 24/7. Tối ưu sử dụng năng lượng tự sản tự
-                      tiêu vào ban đêm.
+                      {cms.text(
+                        "text12",
+                        "Hoạt động ổn định cả khi mất điện 24/7. Tối ưu sử dụng năng lượng tự sản tự tiêu vào ban đêm.",
+                      )}
                     </p>
                   </div>
                 </div>
@@ -287,11 +294,13 @@ export function SolarCalculator() {
                   />
                   <div>
                     <div className="font-bold text-sm text-foreground">
-                      Hệ Hòa Lưới (Không lưu trữ)
+                      {cms.text("text13", "Hệ Hòa Lưới (Không lưu trữ)")}
                     </div>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Chi phí lắp đặt rẻ nhất, thời gian hoàn vốn cực nhanh (4 - 5 năm). Tự động ngắt
-                      khi lưới điện gặp sự cố.
+                      {cms.text(
+                        "text14",
+                        "Chi phí lắp đặt rẻ nhất, thời gian hoàn vốn cực nhanh (4 - 5 năm). Tự động ngắt khi lưới điện gặp sự cố.",
+                      )}
                     </p>
                   </div>
                 </div>
@@ -304,7 +313,7 @@ export function SolarCalculator() {
                 onClick={handleApplyToForm}
                 className="w-full h-13 rounded-full bg-gradient-primary text-white font-bold shadow-glow hover:scale-[1.02] transition-transform flex items-center justify-center gap-2 cursor-pointer text-sm"
               >
-                Áp dụng cấu hình & Nhận báo giá chi tiết
+                {cms.text("text15", "Áp dụng cấu hình & Nhận báo giá chi tiết")}
                 <ArrowRight className="w-4 h-4" />
               </button>
             </div>
@@ -317,27 +326,32 @@ export function SolarCalculator() {
               <div className="p-5 rounded-2xl bg-card border border-border shadow-card flex flex-col justify-between">
                 <div className="flex items-center gap-2 text-muted-foreground text-xs font-semibold uppercase tracking-wider">
                   <Zap className="w-4 h-4 text-solar" />
-                  Công suất đề xuất
+                  {cms.text("text16", "Công suất đề xuất")}
                 </div>
                 <div className="mt-3">
                   <span className="text-2xl sm:text-3xl font-extrabold text-foreground">
                     {recommendedSizeKwp}
                   </span>
-                  <span className="ml-1 text-sm font-bold text-muted-foreground">kWp</span>
+                  <span className="ml-1 text-sm font-bold text-muted-foreground">
+                    {cms.text("text17", "kWp")}
+                  </span>
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-card border border-border shadow-card flex flex-col justify-between">
                 <div className="flex items-center gap-2 text-muted-foreground text-xs font-semibold uppercase tracking-wider">
                   <Layout className="w-4 h-4 text-blue-500" />
-                  Pin & Diện tích mái
+                  {cms.text("text18", "Pin & Diện tích mái")}
                 </div>
                 <div className="mt-3">
                   <div className="text-base sm:text-lg font-extrabold text-foreground">
-                    {panelCount} tấm pin (580Wp)
+                    {panelCount}
+                    {cms.text("text19", " tấm pin (580Wp)")}
                   </div>
                   <div className="text-xs font-semibold text-muted-foreground mt-0.5">
-                    Diện tích cần: ~{roofAreaSqM.toFixed(0)} m²
+                    {cms.text("text20", "Diện tích cần: ~")}
+                    {roofAreaSqM.toFixed(0)}
+                    {cms.text("text21", " m²")}
                   </div>
                 </div>
               </div>
@@ -345,40 +359,45 @@ export function SolarCalculator() {
               <div className="p-5 rounded-2xl bg-card border border-border shadow-card flex flex-col justify-between col-span-2 md:col-span-1">
                 <div className="flex items-center gap-2 text-muted-foreground text-xs font-semibold uppercase tracking-wider">
                   <Sun className="w-4 h-4 text-amber-500" />
-                  Sản lượng điện phát
+                  {cms.text("text22", "Sản lượng điện phát")}
                 </div>
                 <div className="mt-3">
                   <span className="text-2xl sm:text-3xl font-extrabold text-foreground">
                     {Math.round(monthlySolarGenKwh).toLocaleString("vi-VN")}
                   </span>
-                  <span className="ml-1 text-sm font-bold text-muted-foreground">kWh/tháng</span>
+                  <span className="ml-1 text-sm font-bold text-muted-foreground">
+                    {cms.text("text23", "kWh/tháng")}
+                  </span>
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-card border border-border shadow-card flex flex-col justify-between">
                 <div className="flex items-center gap-2 text-muted-foreground text-xs font-semibold uppercase tracking-wider">
                   <Coins className="w-4 h-4 text-emerald-500" />
-                  Tiết kiệm hàng năm
+                  {cms.text("text24", "Tiết kiệm hàng năm")}
                 </div>
                 <div className="mt-3">
                   <span className="text-2xl sm:text-3xl font-extrabold text-emerald-600">
                     {formatCurrency(annualSavingVnd)}
                   </span>
-                  <span className="ml-1 text-sm font-bold text-muted-foreground">/năm</span>
+                  <span className="ml-1 text-sm font-bold text-muted-foreground">
+                    {cms.text("text25", "/năm")}
+                  </span>
                 </div>
               </div>
 
               <div className="p-5 rounded-2xl bg-card border border-border shadow-card flex flex-col justify-between">
                 <div className="flex items-center gap-2 text-muted-foreground text-xs font-semibold uppercase tracking-wider">
                   <Coins className="w-4 h-4 text-purple-500" />
-                  Mức đầu tư dự kiến
+                  {cms.text("text26", "Mức đầu tư dự kiến")}
                 </div>
                 <div className="mt-3">
                   <div className="text-lg sm:text-xl font-extrabold text-purple-700">
-                    {Math.round(costMin / 1000000)} - {Math.round(costMax / 1000000)} triệu
+                    {Math.round(costMin / 1000000)} - {Math.round(costMax / 1000000)}
+                    {cms.text("text27", " triệu")}
                   </div>
                   <div className="text-[10px] text-muted-foreground font-semibold mt-0.5">
-                    Đã bao gồm trọn gói thi công
+                    {cms.text("text28", "Đã bao gồm trọn gói thi công")}
                   </div>
                 </div>
               </div>
@@ -386,16 +405,18 @@ export function SolarCalculator() {
               <div className="p-5 rounded-2xl bg-card border border-border shadow-card flex flex-col justify-between col-span-2 md:col-span-1">
                 <div className="flex items-center gap-2 text-muted-foreground text-xs font-semibold uppercase tracking-wider">
                   <TrendingUp className="w-4 h-4 text-orange-500" />
-                  Thời gian hoàn vốn
+                  {cms.text("text29", "Thời gian hoàn vốn")}
                 </div>
                 <div className="mt-3">
                   <span className="text-2xl sm:text-3xl font-extrabold text-foreground">
                     {paybackYears}
                   </span>
-                  <span className="ml-1 text-sm font-bold text-muted-foreground">năm</span>
+                  <span className="ml-1 text-sm font-bold text-muted-foreground">
+                    {cms.text("text30", "năm")}
+                  </span>
                   <div className="text-[10px] text-emerald-600 font-bold mt-0.5 flex items-center gap-0.5">
                     <CheckCircle className="w-3 h-3 shrink-0" />
-                    Lợi nhuận 20+ năm sau hoàn vốn
+                    {cms.text("text31", "Lợi nhuận 20+ năm sau hoàn vốn")}
                   </div>
                 </div>
               </div>
@@ -404,11 +425,13 @@ export function SolarCalculator() {
             {/* Financial chart */}
             <div className="bg-card p-5 lg:p-6 rounded-3xl border border-border shadow-card">
               <h3 className="text-sm font-bold mb-1 text-foreground flex items-center gap-1.5">
-                📈 Biểu đồ so sánh chi phí tích lũy (15 năm)
+                {cms.text("text32", "📈 Biểu đồ so sánh chi phí tích lũy (15 năm)")}
               </h3>
               <p className="text-xs text-muted-foreground mb-4">
-                Điểm giao nhau là thời điểm hoàn vốn. Sau đó, hệ thống đem lại lợi nhuận hoàn toàn miễn phí.
-                (Giá điện lưới giả định tăng 3%/năm)
+                {cms.text(
+                  "text33",
+                  "Điểm giao nhau là thời điểm hoàn vốn. Sau đó, hệ thống đem lại lợi nhuận hoàn toàn miễn phí. (Giá điện lưới giả định tăng 3%/năm)",
+                )}
               </p>
 
               {isMounted ? (
@@ -481,7 +504,7 @@ export function SolarCalculator() {
                 </div>
               ) : (
                 <div className="h-[240px] flex items-center justify-center text-xs text-muted-foreground">
-                  Đang vẽ biểu đồ tài chính...
+                  {cms.text("text34", "Đang vẽ biểu đồ tài chính...")}
                 </div>
               )}
             </div>
@@ -491,14 +514,18 @@ export function SolarCalculator() {
               <Sun className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
               <div>
                 <h4 className="text-xs font-bold text-emerald-950">
-                  Dự báo tổng tiền tiết kiệm được sau 20 năm vận hành
+                  {cms.text("text35", "Dự báo tổng tiền tiết kiệm được sau 20 năm vận hành")}
                 </h4>
                 <p className="text-sm font-extrabold text-emerald-800 mt-0.5">
-                  Khoảng {formatCurrency(netSavings20Years)} (Đã khấu trừ chi phí lắp đặt ban đầu)
+                  {cms.text("text36", "Khoảng ")}
+                  {formatCurrency(netSavings20Years)}
+                  {cms.text("text37", " (Đã khấu trừ chi phí lắp đặt ban đầu)")}
                 </p>
                 <p className="text-[10px] text-emerald-700/80 mt-1">
-                  * Ước tính dựa trên sản lượng phát điện tiêu chuẩn của tấm pin mặt trời bảo hành
-                  hiệu suất 25 năm và tốc độ tăng giá điện lưới EVN trung bình hàng năm.
+                  {cms.text(
+                    "text38",
+                    "* Ước tính dựa trên sản lượng phát điện tiêu chuẩn của tấm pin mặt trời bảo hành hiệu suất 25 năm và tốc độ tăng giá điện lưới EVN trung bình hàng năm.",
+                  )}
                 </p>
               </div>
             </div>

@@ -1,9 +1,10 @@
+import { useSiteContent } from "@/lib/content/site";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { useLocation } from "@tanstack/react-router";
 import logoRed from "@/assets/real/logo.jpg";
 
-const links = [
+const base_links = [
   { href: "/#about", label: "Giới thiệu" },
   { href: "/#services", label: "Dịch vụ" },
   { href: "/#projects", label: "Dự án" },
@@ -14,10 +15,12 @@ const links = [
 ];
 
 export function Header({ transparent = false }: { transparent?: boolean }) {
+  const cms = useSiteContent("Header");
+  const links = cms.list("links", base_links);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("about");
-  
+
   const location = useLocation();
   const currentPath = location.pathname;
 
@@ -37,7 +40,7 @@ export function Header({ transparent = false }: { transparent?: boolean }) {
 
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 220; // offset for header height + spacing
-      
+
       // If near the top, default to first section
       if (window.scrollY < 100) {
         setActiveSection("about");
@@ -45,7 +48,7 @@ export function Header({ transparent = false }: { transparent?: boolean }) {
       }
 
       const sections = ["about", "services", "projects", "gallery", "testimonials", "contact"];
-      
+
       let currentSection = "about";
       for (const id of sections) {
         const el = document.getElementById(id);
@@ -98,9 +101,9 @@ export function Header({ transparent = false }: { transparent?: boolean }) {
               isTransparent ? "text-white/80" : "text-muted-foreground"
             }`}
           >
-            Dựng xây
+            {cms.text("text01", "Dựng xây")}
             <br />
-            tổ ấm Việt
+            {cms.text("text02", "tổ ấm Việt")}
           </span>
         </a>
 
@@ -130,10 +133,10 @@ export function Header({ transparent = false }: { transparent?: boolean }) {
         </nav>
 
         <a
-          href="#quote"
+          href="/#quote"
           className="hidden lg:inline-flex items-center justify-center h-11 px-5 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow hover:scale-105 transition-transform"
         >
-          Nhận báo giá
+          {cms.text("text03", "Nhận báo giá")}
         </a>
 
         <button
@@ -166,11 +169,11 @@ export function Header({ transparent = false }: { transparent?: boolean }) {
               );
             })}
             <a
-              href="#quote"
+              href="/#quote"
               onClick={() => setOpen(false)}
               className="mt-3 h-11 grid place-items-center rounded-full bg-gradient-primary text-primary-foreground font-semibold"
             >
-              Nhận báo giá miễn phí
+              {cms.text("text04", "Nhận báo giá miễn phí")}
             </a>
           </nav>
         </div>

@@ -1,3 +1,4 @@
+import { useSiteContent, ManagedImage } from "@/lib/content/site";
 import { useEffect, useState } from "react";
 import { Camera, ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 import htHotelCf from "@/assets/real/ht_hotel_cf.jpg";
@@ -21,7 +22,7 @@ import img_z7578_220 from "@/assets/real/z7910637578220_046ba8f900b106b0ba3483ea
 import img_z7578_221 from "@/assets/real/z7910637578221_ce4d3e0d4ac53babee31e2290e4879cd.jpg";
 import img_z7626 from "@/assets/real/z7910637626200_46c5cea1fb4dbb5aae4b88a65d247e19.jpg";
 
-const photos = [
+const base_photos = [
   {
     src: maiNhaPho,
     title: "Hệ áp mái biệt thự – TP. Vinh",
@@ -52,39 +53,48 @@ const photos = [
 ];
 
 export function Gallery() {
+  const cms = useSiteContent("Gallery");
+  const photos = cms.list("photos", base_photos);
   const [activePhotoIndex, setActivePhotoIndex] = useState<number | null>(null);
 
   // Keyboard navigation for Lightbox
   useEffect(() => {
     if (activePhotoIndex === null) return;
-    
+
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setActivePhotoIndex(null);
       } else if (e.key === "ArrowRight") {
         setActivePhotoIndex((prev) => (prev !== null ? (prev + 1) % photos.length : null));
       } else if (e.key === "ArrowLeft") {
-        setActivePhotoIndex((prev) => (prev !== null ? (prev - 1 + photos.length) % photos.length : null));
+        setActivePhotoIndex((prev) =>
+          prev !== null ? (prev - 1 + photos.length) % photos.length : null,
+        );
       }
     };
-    
+
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [activePhotoIndex]);
+  }, [activePhotoIndex, photos.length]);
 
   return (
     <section id="gallery" className="py-20 lg:py-28 bg-secondary/30">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-flex items-center gap-2 text-sm font-semibold text-primary uppercase tracking-wider">
-            <Camera className="w-4 h-4" /> Hình ảnh thực tế
+            <Camera className="w-4 h-4" />
+            {cms.text("text01", " Hình ảnh thực tế")}
           </span>
           <h2 className="mt-3 text-3xl lg:text-5xl font-bold">
-            Công trình <span className="text-gradient-sun">Solar Win</span> đã thi công
+            {cms.text("text02", "Công trình ")}
+            <span className="text-gradient-sun">{cms.text("text03", "Solar Win")}</span>
+            {cms.text("text04", " đã thi công")}
           </h2>
           <p className="mt-4 text-muted-foreground">
-            Hình ảnh thực tế tại các công trình hộ gia đình và doanh nghiệp – thiết bị chính hãng
-            SolaX, Pylontech, Huawei, BYD, JA Solar.
+            {cms.text(
+              "text05",
+              "Hình ảnh thực tế tại các công trình hộ gia đình và doanh nghiệp – thiết bị chính hãng SolaX, Pylontech, Huawei, BYD, JA Solar.",
+            )}
           </p>
         </div>
 
@@ -95,14 +105,15 @@ export function Gallery() {
               onClick={() => setActivePhotoIndex(idx)}
               className="group aspect-[4/3] relative overflow-hidden rounded-2xl border border-border/40 shadow-card hover:shadow-elevated transition-all duration-300 cursor-pointer bg-card"
             >
-              <img
+              <ManagedImage
                 src={p.src}
-                alt={p.title}
+                fallbackSrc={p.$fallback}
+                alt={p.$alt || p.title}
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-85 transition-opacity duration-300" />
-              
+
               {/* Premium Floating glassmorphism label */}
               <div className="absolute bottom-3 inset-x-3 p-3 rounded-xl bg-background/80 dark:bg-charcoal/80 backdrop-blur-md border border-border/60 shadow-sm transform translate-y-1 group-hover:translate-y-0 transition-all duration-300 flex items-center justify-between gap-2">
                 <div className="min-w-0">
@@ -123,7 +134,7 @@ export function Gallery() {
       </div>
 
       {/* Lightbox Modal */}
-      {activePhotoIndex !== null && (
+      {activePhotoIndex !== null && photos[activePhotoIndex] && (
         <div
           className="fixed inset-0 z-50 bg-charcoal/95 backdrop-blur-lg flex items-center justify-center p-4 md:p-8"
           onClick={() => setActivePhotoIndex(null)}
@@ -140,13 +151,15 @@ export function Gallery() {
           <button
             onClick={(e) => {
               e.stopPropagation();
-              setActivePhotoIndex((prev) => (prev !== null ? (prev - 1 + photos.length) % photos.length : null));
+              setActivePhotoIndex((prev) =>
+                prev !== null ? (prev - 1 + photos.length) % photos.length : null,
+              );
             }}
             className="absolute left-4 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors z-50"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
-          
+
           <button
             onClick={(e) => {
               e.stopPropagation();
@@ -163,13 +176,14 @@ export function Gallery() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative max-h-[70vh] flex items-center justify-center overflow-hidden rounded-2xl bg-black/40 border border-white/10 shadow-2xl">
-              <img
+              <ManagedImage
                 src={photos[activePhotoIndex].src}
-                alt={photos[activePhotoIndex].title}
+                fallbackSrc={photos[activePhotoIndex].$fallback}
+                alt={photos[activePhotoIndex].$alt || photos[activePhotoIndex].title}
                 className="max-h-[70vh] max-w-full object-contain"
               />
             </div>
-            
+
             <div className="text-center mt-2">
               <span className="text-xs uppercase tracking-widest font-bold text-solar block">
                 {photos[activePhotoIndex].tag}
@@ -178,7 +192,8 @@ export function Gallery() {
                 {photos[activePhotoIndex].title}
               </h3>
               <p className="mt-1 text-xs text-white/50">
-                Ảnh {activePhotoIndex + 1} / {photos.length}
+                {cms.text("text06", "Ảnh ")}
+                {activePhotoIndex + 1} / {photos.length}
               </p>
             </div>
           </div>

@@ -19,6 +19,22 @@ dist-ssr
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.swb
+*.sql.bak
+backups/
+admin/dist/
+test-results/
+playwright-report/
 
 # Editor directories and files
 .vscode/*

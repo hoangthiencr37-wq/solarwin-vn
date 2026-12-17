@@ -1,3 +1,4 @@
+import { useSiteContent, useSiteSeo, ManagedImage } from "@/lib/content/site";
 import { ComponentType } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { Header } from "@/components/site/Header";
@@ -71,7 +72,7 @@ export const Route = createFileRoute("/vat-tu")({
 
 /* ============== DATA ============== */
 
-const panels = [
+const base_panels = [
   {
     brand: "JA Solar",
     origin: "Trung Quốc",
@@ -139,7 +140,7 @@ const panels = [
   },
 ];
 
-const inverters = [
+const base_inverters = [
   {
     brand: "Solis",
     type: "On-grid / Hybrid",
@@ -208,7 +209,7 @@ const inverters = [
   },
 ];
 
-const pylontechModels = [
+const base_pylontechModels = [
   {
     name: "Pylontech US3000C",
     cap: "3.5 kWh",
@@ -283,7 +284,7 @@ const pylontechModels = [
   },
 ];
 
-const pylonCompare = [
+const base_pylonCompare = [
   {
     brand: "Pylontech",
     chem: "LiFePO4",
@@ -352,7 +353,7 @@ const pylonCompare = [
   },
 ];
 
-const acdc = [
+const base_acdc = [
   { name: "MCCB", desc: "Aptomat tổng bảo vệ quá tải, ngắn mạch toàn hệ" },
   { name: "MCB", desc: "Aptomat nhánh bảo vệ từng tải, từng chuỗi" },
   { name: "SPD AC", desc: "Chống sét lan truyền phía AC – bảo vệ inverter" },
@@ -363,22 +364,22 @@ const acdc = [
   { name: "Đồng hồ đo điện", desc: "Smart meter đo sản lượng, công suất phát/tiêu thụ" },
 ];
 
-const ground = [
+const base_ground = [
   { name: "Kim thu sét", desc: "Thu sét đánh thẳng, dẫn dòng xuống đất an toàn" },
   { name: "Cọc tiếp địa", desc: "Cọc đồng/mạ đồng đóng sâu, giảm điện trở đất < 10Ω" },
   { name: "Dây đồng trần", desc: "Liên kết hệ tiếp địa, kim thu sét và tủ điện" },
   { name: "Hộp kiểm tra điện trở đất", desc: "Đo kiểm định kỳ điện trở tiếp địa hệ thống" },
 ];
 
-const cables = [
+const base_cables = [
   { name: "Dây DC 4mm²", desc: "Đấu chuỗi tấm pin tới combiner / inverter" },
   { name: "Dây DC 6mm²", desc: "Dòng cao, hệ công suất lớn / khoảng cách xa" },
   { name: "Dây AC", desc: "Từ inverter về tủ điện AC và lưới điện" },
   { name: "Dây tiếp địa", desc: "Liên kết khung giá đỡ, vỏ inverter, tủ điện" },
 ];
-const cableBrands = ["Cadivi", "LS Vina", "Lion", "Goldcup"];
+const base_cableBrands = ["Cadivi", "LS Vina", "Lion", "Goldcup"];
 
-const racking = [
+const base_racking = [
   { name: "Rail nhôm", desc: "Thanh ray nhôm anode chịu lực, chống ăn mòn" },
   { name: "Kẹp giữa", desc: "Cố định 2 tấm pin liền kề trên rail" },
   { name: "Kẹp biên", desc: "Cố định tấm pin ngoài cùng của dãy" },
@@ -387,7 +388,7 @@ const racking = [
   { name: "Chân U", desc: "Khung tam giác / nâng cao góc nghiêng tối ưu" },
 ];
 
-const accessories = [
+const base_accessories = [
   "Ống ruột gà",
   "Máng cáp",
   "Dây rút UV",
@@ -398,7 +399,7 @@ const accessories = [
   "Nẹp cáp",
 ];
 
-const smart = [
+const base_smart = [
   { name: "Smart Meter", desc: "Đo sản lượng, phát/tiêu thụ thời gian thực" },
   { name: "Data Logger", desc: "Ghi log dữ liệu, truyền lên cloud" },
   { name: "WiFi Dongle", desc: "Kết nối inverter với app điện thoại" },
@@ -406,7 +407,7 @@ const smart = [
   { name: "Bộ giám sát từ xa", desc: "Cảnh báo sự cố, theo dõi qua app 24/7" },
 ];
 
-const solutions = [
+const base_solutions = [
   {
     tag: "Tiết kiệm",
     title: "Hệ tiết kiệm On-grid",
@@ -451,6 +452,26 @@ function SectionHeader({ icon: Icon, eyebrow, title, desc }: SectionHeaderProps)
 }
 
 function VatTuPage() {
+  useSiteSeo("Catalog");
+  const cms = useSiteContent("Catalog");
+  const panels = cms.list("panels", base_panels);
+  const inverters = cms.list("inverters", base_inverters);
+  const pylontechModels = cms.list("pylontechModels", base_pylontechModels);
+  const pylonCompare = cms.list("pylonCompare", base_pylonCompare);
+  const acdc = cms.list("acdc", base_acdc);
+  const ground = cms.list("ground", base_ground);
+  const cables = cms.list("cables", base_cables);
+  const cableBrands = cms.strings("cableBrands", base_cableBrands);
+  const racking = cms.list("racking", base_racking);
+  const accessories = cms.strings("accessories", base_accessories);
+  const smart = cms.list("smart", base_smart);
+  const solutions = cms.list("solutions", base_solutions);
+  const media_img_z0969_185 = cms.image(
+    "Catalog.featured.all-in-one",
+    img_z0969_185,
+    "Biến tần Pylontech Hybrid All-in-one",
+  );
+  const media_img_z2597 = cms.image("Catalog.featured.mc4", img_z2597, "Đầu nối MC4 IP68");
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
@@ -461,28 +482,39 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8 relative">
             <div className="max-w-3xl">
               <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest bg-solar text-charcoal px-3 py-1.5 rounded-full">
-                <Star className="w-3.5 h-3.5" /> Catalogue Solar Win 2026
+                <Star className="w-3.5 h-3.5" />
+                {cms.text("text01", " Catalogue Solar Win 2026")}
               </span>
               <h1 className="mt-5 text-4xl lg:text-6xl font-extrabold leading-tight">
-                Danh mục <span className="text-gradient-sun">vật tư điện mặt trời</span>
+                {cms.text("text02", "Danh mục ")}
+                <span className="text-gradient-sun">
+                  {cms.text("text03", "vật tư điện mặt trời")}
+                </span>
               </h1>
               <p className="mt-5 text-lg text-white/85">
-                Toàn bộ thiết bị – linh kiện chính hãng Solar Win đang phân phối & thi công: tấm pin
-                Tier 1, inverter Hybrid, pin lưu trữ <strong>Pylontech</strong>, tủ điện AC/DC,
-                khung giá đỡ, hệ tiếp địa & phụ kiện giám sát thông minh.
+                {cms.text(
+                  "text04",
+                  "Toàn bộ thiết bị – linh kiện chính hãng Solar Win đang phân phối & thi công: tấm pin Tier 1, inverter Hybrid, pin lưu trữ ",
+                )}
+                <strong>{cms.text("text05", "Pylontech")}</strong>
+                {cms.text(
+                  "text06",
+                  ", tủ điện AC/DC, khung giá đỡ, hệ tiếp địa & phụ kiện giám sát thông minh.",
+                )}
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <a
                   href="#pylontech"
                   className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-gradient-primary font-semibold shadow-glow hover:scale-105 transition-transform"
                 >
-                  <Battery className="w-4 h-4" /> Xem Pylontech
+                  <Battery className="w-4 h-4" />
+                  {cms.text("text07", " Xem Pylontech")}
                 </a>
                 <a
-                  href="tel:0972545686"
+                  href={cms.contact("phoneSecondary", "0972545686", "tel:")}
                   className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-white/10 backdrop-blur border border-white/20 font-semibold hover:bg-white/20"
                 >
-                  <Phone className="w-4 h-4" /> 0972 545 686
+                  <Phone className="w-4 h-4" /> {cms.contact("phoneSecondaryLabel", "0972 545 686")}
                 </a>
               </div>
             </div>
@@ -494,9 +526,12 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Sun}
-              eyebrow="01 — Tấm pin"
-              title="Tấm pin năng lượng mặt trời"
-              desc="So sánh trực quan 5 thương hiệu hàng đầu thế giới đang được Solar Win lắp đặt."
+              eyebrow={cms.text("eyebrow01", "01 — Tấm pin")}
+              title={cms.text("title01", "Tấm pin năng lượng mặt trời")}
+              desc={cms.text(
+                "desc01",
+                "So sánh trực quan 5 thương hiệu hàng đầu thế giới đang được Solar Win lắp đặt.",
+              )}
             />
             <div className="overflow-x-auto rounded-2xl border border-border shadow-card">
               <table className="w-full text-sm min-w-[900px]">
@@ -542,9 +577,10 @@ function VatTuPage() {
                 >
                   {/* Image container */}
                   <div className="aspect-[4/3] w-full bg-gradient-to-br from-secondary/50 to-secondary/10 flex items-center justify-center p-6 relative overflow-hidden shrink-0 border-b border-border">
-                    <img
+                    <ManagedImage
                       src={p.img}
-                      alt={p.brand}
+                      fallbackSrc={p.$fallback}
+                      alt={p.$alt || p.brand}
                       loading="lazy"
                       className="max-h-full max-w-full object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-500"
                     />
@@ -552,7 +588,7 @@ function VatTuPage() {
                       {p.origin}
                     </div>
                   </div>
-                  
+
                   {/* Card Content */}
                   <div className="p-6 flex-1 flex flex-col justify-between">
                     <div>
@@ -566,20 +602,28 @@ function VatTuPage() {
                           {"☆".repeat(5 - p.rating)}
                         </div>
                       </div>
-                      
+
                       {/* Specs badges / details */}
                       <div className="mt-4 grid grid-cols-2 gap-3 text-xs border-b border-border/60 pb-4">
                         <div>
-                          <span className="text-muted-foreground block mb-0.5">Công suất:</span>
+                          <span className="text-muted-foreground block mb-0.5">
+                            {cms.text("text08", "Công suất:")}
+                          </span>
                           <span className="font-semibold text-foreground">{p.power}</span>
                         </div>
                         <div>
-                          <span className="text-muted-foreground block mb-0.5">Hiệu suất:</span>
+                          <span className="text-muted-foreground block mb-0.5">
+                            {cms.text("text09", "Hiệu suất:")}
+                          </span>
                           <span className="font-semibold text-foreground">{p.eff}</span>
                         </div>
                         <div className="col-span-2">
-                          <span className="text-muted-foreground block mb-0.5">Công nghệ Cell:</span>
-                          <span className="font-semibold text-foreground truncate block">{p.cell}</span>
+                          <span className="text-muted-foreground block mb-0.5">
+                            {cms.text("text10", "Công nghệ Cell:")}
+                          </span>
+                          <span className="font-semibold text-foreground truncate block">
+                            {p.cell}
+                          </span>
                         </div>
                       </div>
 
@@ -588,30 +632,35 @@ function VatTuPage() {
                         <div className="flex gap-2.5 text-sm">
                           <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
                           <div>
-                            <span className="font-bold text-emerald-600 dark:text-emerald-400">Ưu điểm: </span>
+                            <span className="font-bold text-emerald-600 dark:text-emerald-400">
+                              {cms.text("text11", "Ưu điểm: ")}
+                            </span>
                             <span className="text-muted-foreground">{p.pros}</span>
                           </div>
                         </div>
                         <div className="flex gap-2.5 text-sm">
                           <XCircle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
                           <div>
-                            <span className="font-bold text-amber-600 dark:text-amber-400">Nhược điểm: </span>
+                            <span className="font-bold text-amber-600 dark:text-amber-400">
+                              {cms.text("text12", "Nhược điểm: ")}
+                            </span>
                             <span className="text-muted-foreground">{p.cons}</span>
                           </div>
                         </div>
                       </div>
                     </div>
-                    
+
                     {/* Action button */}
                     <div className="mt-6 pt-4 border-t border-border/60 flex items-center justify-between">
                       <div className="text-xs text-muted-foreground">
-                        Bảo hành: <span className="font-bold text-foreground">{p.warrantyP}</span>
+                        {cms.text("text13", "Bảo hành: ")}
+                        <span className="font-bold text-foreground">{p.warrantyP}</span>
                       </div>
                       <a
-                        href="tel:0972545686"
+                        href={cms.contact("phoneSecondary", "0972545686", "tel:")}
                         className="inline-flex items-center justify-center h-8 px-4 rounded-full bg-secondary text-foreground group-hover:bg-primary group-hover:text-white transition-all text-xs font-semibold"
                       >
-                        Liên hệ tư vấn
+                        {cms.text("text14", "Liên hệ tư vấn")}
                       </a>
                     </div>
                   </div>
@@ -626,59 +675,73 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Zap}
-              eyebrow="02 — Inverter"
-              title="Biến tần On-grid & Hybrid"
-              desc="6 thương hiệu inverter Solar Win tin dùng cho hộ gia đình và doanh nghiệp."
+              eyebrow={cms.text("eyebrow02", "02 — Inverter")}
+              title={cms.text("title02", "Biến tần On-grid & Hybrid")}
+              desc={cms.text(
+                "desc02",
+                "6 thương hiệu inverter Solar Win tin dùng cho hộ gia đình và doanh nghiệp.",
+              )}
             />
 
             {/* Featured: Pylontech All-in-one Inverter */}
             <div className="mb-10 rounded-3xl overflow-hidden bg-card border border-border shadow-elevated grid md:grid-cols-2 gap-0">
               <div className="bg-gradient-to-br from-secondary/40 to-secondary/10 flex items-center justify-center p-8">
-                <img
-                  src={img_z0969_185}
-                  alt="Biến tần Pylontech Hybrid All-in-one"
+                <ManagedImage
+                  src={media_img_z0969_185.src}
+                  fallbackSrc={media_img_z0969_185.fallbackSrc}
+                  alt={media_img_z0969_185.alt}
                   className="max-h-[420px] w-auto object-contain drop-shadow-xl"
                   loading="lazy"
                 />
               </div>
               <div className="p-8 lg:p-10 flex flex-col justify-center">
                 <span className="text-xs font-semibold tracking-widest text-primary uppercase">
-                  Featured · Pylontech
+                  {cms.text("text15", "Featured · Pylontech")}
                 </span>
                 <h3 className="mt-2 text-2xl lg:text-3xl font-bold">
-                  Biến tần Hybrid Pylontech All-in-one
+                  {cms.text("text16", "Biến tần Hybrid Pylontech All-in-one")}
                 </h3>
                 <p className="mt-3 text-muted-foreground">
-                  Giải pháp tích hợp inverter Hybrid + BMS pin lưu trữ trong một thiết bị duy nhất –
-                  thiết kế gọn, lắp đặt nhanh, tối ưu cho hộ gia đình và biệt thự hiện đại.
+                  {cms.text(
+                    "text17",
+                    "Giải pháp tích hợp inverter Hybrid + BMS pin lưu trữ trong một thiết bị duy nhất – thiết kế gọn, lắp đặt nhanh, tối ưu cho hộ gia đình và biệt thự hiện đại.",
+                  )}
                 </p>
                 <dl className="mt-5 grid grid-cols-2 gap-4 text-sm">
                   <div>
-                    <dt className="text-xs text-muted-foreground">Công suất</dt>
-                    <dd className="font-semibold">5 – 12 kW</dd>
+                    <dt className="text-xs text-muted-foreground">
+                      {cms.text("text18", "Công suất")}
+                    </dt>
+                    <dd className="font-semibold">{cms.text("text19", "5 – 12 kW")}</dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-muted-foreground">Hiệu suất</dt>
+                    <dt className="text-xs text-muted-foreground">
+                      {cms.text("text20", "Hiệu suất")}
+                    </dt>
                     <dd className="font-semibold">≥ 97.6%</dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-muted-foreground">Bảo hành</dt>
-                    <dd className="font-semibold">10 năm</dd>
+                    <dt className="text-xs text-muted-foreground">
+                      {cms.text("text21", "Bảo hành")}
+                    </dt>
+                    <dd className="font-semibold">{cms.text("text22", "10 năm")}</dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-muted-foreground">Chuẩn pin</dt>
-                    <dd className="font-semibold">LiFePO4</dd>
+                    <dt className="text-xs text-muted-foreground">
+                      {cms.text("text23", "Chuẩn pin")}
+                    </dt>
+                    <dd className="font-semibold">{cms.text("text24", "LiFePO4")}</dd>
                   </div>
                 </dl>
                 <div className="mt-5 flex flex-wrap gap-2">
                   <span className="text-xs px-3 py-1 rounded-full bg-solar/20 text-charcoal font-semibold">
-                    All-in-one
+                    {cms.text("text25", "All-in-one")}
                   </span>
                   <span className="text-xs px-3 py-1 rounded-full bg-primary/10 text-primary font-semibold">
-                    Hybrid
+                    {cms.text("text26", "Hybrid")}
                   </span>
                   <span className="text-xs px-3 py-1 rounded-full bg-secondary text-foreground font-semibold">
-                    EPS backup
+                    {cms.text("text27", "EPS backup")}
                   </span>
                 </div>
               </div>
@@ -692,9 +755,10 @@ function VatTuPage() {
                 >
                   {/* Image container */}
                   <div className="aspect-[4/3] w-full bg-gradient-to-br from-secondary/50 to-secondary/10 flex items-center justify-center p-6 relative overflow-hidden shrink-0 border-b border-border">
-                    <img
+                    <ManagedImage
                       src={i.img}
-                      alt={i.brand}
+                      fallbackSrc={i.$fallback}
+                      alt={i.$alt || i.brand}
                       loading="lazy"
                       className="max-h-full max-w-full object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-500"
                     />
@@ -712,7 +776,7 @@ function VatTuPage() {
                           {i.brand}
                         </h3>
                         <span className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary font-semibold">
-                          Inverter
+                          {cms.text("text28", "Inverter")}
                         </span>
                       </div>
                       <div className="mt-1 text-sm text-muted-foreground">{i.type}</div>
@@ -720,11 +784,15 @@ function VatTuPage() {
                       {/* Specs Grid */}
                       <div className="mt-4 grid grid-cols-2 gap-3 text-xs border-b border-border/60 pb-4">
                         <div>
-                          <span className="text-muted-foreground block mb-0.5">Công suất:</span>
+                          <span className="text-muted-foreground block mb-0.5">
+                            {cms.text("text29", "Công suất:")}
+                          </span>
                           <span className="font-semibold text-foreground">{i.power}</span>
                         </div>
                         <div>
-                          <span className="text-muted-foreground block mb-0.5">Hiệu suất:</span>
+                          <span className="text-muted-foreground block mb-0.5">
+                            {cms.text("text30", "Hiệu suất:")}
+                          </span>
                           <span className="font-semibold text-foreground">{i.eff}</span>
                         </div>
                       </div>
@@ -734,14 +802,18 @@ function VatTuPage() {
                         <div className="flex gap-2.5 text-sm">
                           <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
                           <div>
-                            <span className="font-bold text-emerald-600 dark:text-emerald-400">Ưu điểm: </span>
+                            <span className="font-bold text-emerald-600 dark:text-emerald-400">
+                              {cms.text("text31", "Ưu điểm: ")}
+                            </span>
                             <span className="text-muted-foreground">{i.pros}</span>
                           </div>
                         </div>
                         <div className="flex gap-2.5 text-sm">
                           <XCircle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
                           <div>
-                            <span className="font-bold text-amber-600 dark:text-amber-400">Nhược điểm: </span>
+                            <span className="font-bold text-amber-600 dark:text-amber-400">
+                              {cms.text("text32", "Nhược điểm: ")}
+                            </span>
                             <span className="text-muted-foreground">{i.cons}</span>
                           </div>
                         </div>
@@ -751,13 +823,14 @@ function VatTuPage() {
                     {/* Action button */}
                     <div className="mt-6 pt-4 border-t border-border/60 flex items-center justify-between">
                       <div className="text-xs text-muted-foreground">
-                        Bảo hành: <span className="font-bold text-foreground">{i.warranty}</span>
+                        {cms.text("text33", "Bảo hành: ")}
+                        <span className="font-bold text-foreground">{i.warranty}</span>
                       </div>
                       <a
-                        href="tel:0972545686"
+                        href={cms.contact("phoneSecondary", "0972545686", "tel:")}
                         className="inline-flex items-center justify-center h-8 px-4 rounded-full bg-secondary text-foreground group-hover:bg-primary group-hover:text-white transition-all text-xs font-semibold"
                       >
-                        Liên hệ tư vấn
+                        {cms.text("text34", "Liên hệ tư vấn")}
                       </a>
                     </div>
                   </div>
@@ -776,15 +849,22 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8 relative">
             <div className="text-center max-w-3xl mx-auto">
               <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest bg-solar text-charcoal px-3 py-1.5 rounded-full">
-                <Star className="w-3.5 h-3.5 fill-charcoal" /> Sản phẩm chủ lực Solar Win
+                <Star className="w-3.5 h-3.5 fill-charcoal" />
+                {cms.text("text35", " Sản phẩm chủ lực Solar Win")}
               </span>
               <h2 className="mt-5 text-4xl lg:text-5xl font-extrabold">
-                Pin lưu trữ <span className="text-gradient-sun">Pylontech</span>
+                {cms.text("text36", "Pin lưu trữ ")}
+                <span className="text-gradient-sun">{cms.text("text37", "Pylontech")}</span>
               </h2>
               <p className="mt-5 text-white/80 text-lg">
-                Pylontech là thương hiệu pin Lithium <strong>LiFePO4</strong> hàng đầu thế giới — độ
-                ổn định cao, tuổi thọ <strong>6.000+ chu kỳ</strong>, tương thích rộng nhất với mọi
-                inverter Hybrid, được sử dụng trong hàng triệu hệ thống điện mặt trời toàn cầu.
+                {cms.text("text38", "Pylontech là thương hiệu pin Lithium ")}
+                <strong>{cms.text("text39", "LiFePO4")}</strong>
+                {cms.text("text40", " hàng đầu thế giới — độ ổn định cao, tuổi thọ ")}
+                <strong>{cms.text("text41", "6.000+ chu kỳ")}</strong>
+                {cms.text(
+                  "text42",
+                  ", tương thích rộng nhất với mọi inverter Hybrid, được sử dụng trong hàng triệu hệ thống điện mặt trời toàn cầu.",
+                )}
               </p>
             </div>
 
@@ -795,9 +875,10 @@ function VatTuPage() {
                   className="rounded-3xl overflow-hidden bg-white/5 backdrop-blur border border-white/10 hover:border-solar/60 transition-all"
                 >
                   <div className="aspect-[4/3] overflow-hidden bg-white flex items-center justify-center p-6">
-                    <img
+                    <ManagedImage
                       src={m.img}
-                      alt={m.name}
+                      fallbackSrc={m.$fallback}
+                      alt={m.$alt || m.name}
                       loading="lazy"
                       className="max-h-full max-w-full object-contain hover:scale-105 transition-transform duration-500"
                     />
@@ -806,19 +887,19 @@ function VatTuPage() {
                     <h3 className="text-xl font-bold text-solar">{m.name}</h3>
                     <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
                       <div className="bg-white/5 rounded-lg px-3 py-2">
-                        <div className="text-white/60">Dung lượng</div>
+                        <div className="text-white/60">{cms.text("text43", "Dung lượng")}</div>
                         <div className="font-bold">{m.cap}</div>
                       </div>
                       <div className="bg-white/5 rounded-lg px-3 py-2">
-                        <div className="text-white/60">Điện áp</div>
+                        <div className="text-white/60">{cms.text("text44", "Điện áp")}</div>
                         <div className="font-bold">{m.volt}</div>
                       </div>
                       <div className="bg-white/5 rounded-lg px-3 py-2">
-                        <div className="text-white/60">Hoá học</div>
+                        <div className="text-white/60">{cms.text("text45", "Hoá học")}</div>
                         <div className="font-bold">{m.chem}</div>
                       </div>
                       <div className="bg-white/5 rounded-lg px-3 py-2">
-                        <div className="text-white/60">Chu kỳ</div>
+                        <div className="text-white/60">{cms.text("text46", "Chu kỳ")}</div>
                         <div className="font-bold">{m.cycle}</div>
                       </div>
                     </div>
@@ -831,7 +912,7 @@ function VatTuPage() {
                       ))}
                     </ul>
                     <div className="mt-4 pt-4 border-t border-white/10 text-xs text-white/70">
-                      <b>Ứng dụng:</b> {m.use}
+                      <b>{cms.text("text47", "Ứng dụng:")}</b> {m.use}
                     </div>
                   </div>
                 </article>
@@ -841,7 +922,7 @@ function VatTuPage() {
             {/* COMPARE TABLE */}
             <div className="mt-16">
               <h3 className="text-2xl lg:text-3xl font-bold text-center">
-                So sánh Pylontech với các thương hiệu khác
+                {cms.text("text48", "So sánh Pylontech với các thương hiệu khác")}
               </h3>
               <div className="mt-8 overflow-x-auto rounded-2xl border border-white/10 bg-white/5 backdrop-blur">
                 <table className="w-full text-sm min-w-[900px]">
@@ -898,9 +979,12 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Shield}
-              eyebrow="04 — Tủ điện"
-              title="Tủ điện AC/DC & thiết bị bảo vệ"
-              desc="Đảm bảo an toàn cho toàn bộ hệ thống, inverter và pin lưu trữ."
+              eyebrow={cms.text("eyebrow03", "04 — Tủ điện")}
+              title={cms.text("title03", "Tủ điện AC/DC & thiết bị bảo vệ")}
+              desc={cms.text(
+                "desc03",
+                "Đảm bảo an toàn cho toàn bộ hệ thống, inverter và pin lưu trữ.",
+              )}
             />
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {acdc.map((x) => (
@@ -921,9 +1005,12 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Shield}
-              eyebrow="05 — Tiếp địa & chống sét"
-              title="Hệ thống tiếp địa và chống sét"
-              desc="Bảo vệ inverter, pin lưu trữ và tài sản khỏi sét đánh & dòng rò."
+              eyebrow={cms.text("eyebrow04", "05 — Tiếp địa & chống sét")}
+              title={cms.text("title04", "Hệ thống tiếp địa và chống sét")}
+              desc={cms.text(
+                "desc04",
+                "Bảo vệ inverter, pin lưu trữ và tài sản khỏi sét đánh & dòng rò.",
+              )}
             />
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {ground.map((x) => (
@@ -945,31 +1032,37 @@ function VatTuPage() {
             <div>
               <SectionHeader
                 icon={Plug}
-                eyebrow="06 — Đầu nối"
-                title="Đầu nối MC4 chính hãng"
-                desc=""
+                eyebrow={cms.text("eyebrow05", "06 — Đầu nối")}
+                title={cms.text("title05", "Đầu nối MC4 chính hãng")}
+                desc={cms.text("desc05", "")}
               />
               <ul className="space-y-3 text-sm">
                 <li className="flex gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" /> MC4 chính hãng, chuẩn
-                  quốc tế
+                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                  {cms.text("text49", " MC4 chính hãng, chuẩn quốc tế")}
                 </li>
                 <li className="flex gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" /> Chuẩn chống nước{" "}
-                  <b>IP68</b> – ngâm nước vẫn an toàn
+                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                  {cms.text("text50", " Chuẩn chống nước")} <b>{cms.text("text51", "IP68")}</b>
+                  {cms.text("text52", " – ngâm nước vẫn an toàn")}
                 </li>
                 <li className="flex gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" /> Chịu UV – không lão hoá
-                  ngoài trời 25+ năm
+                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                  {cms.text("text53", " Chịu UV – không lão hoá ngoài trời 25+ năm")}
                 </li>
                 <li className="flex gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" /> Kết nối nhanh, tiếp xúc
-                  thấp – giảm tổn hao
+                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                  {cms.text("text54", " Kết nối nhanh, tiếp xúc thấp – giảm tổn hao")}
                 </li>
               </ul>
             </div>
             <div className="rounded-3xl overflow-hidden shadow-elevated">
-              <img src={img_z2597} alt="Đầu nối MC4 IP68" className="w-full h-full object-cover" />
+              <ManagedImage
+                src={media_img_z2597.src}
+                fallbackSrc={media_img_z2597.fallbackSrc}
+                alt={media_img_z2597.alt}
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </section>
@@ -979,9 +1072,9 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Cable}
-              eyebrow="07 — Dây cáp"
-              title="Dây cáp điện mặt trời chuyên dụng"
-              desc=""
+              eyebrow={cms.text("eyebrow06", "07 — Dây cáp")}
+              title={cms.text("title06", "Dây cáp điện mặt trời chuyên dụng")}
+              desc={cms.text("desc06", "")}
             />
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {cables.map((c) => (
@@ -996,7 +1089,7 @@ function VatTuPage() {
             </div>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <span className="text-sm font-semibold text-muted-foreground">
-                Thương hiệu Solar Win sử dụng:
+                {cms.text("text55", "Thương hiệu Solar Win sử dụng:")}
               </span>
               {cableBrands.map((b) => (
                 <span
@@ -1015,9 +1108,9 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Wrench}
-              eyebrow="08 — Khung giá đỡ"
-              title="Hệ khung giá đỡ nhôm – inox"
-              desc="Chịu lực, chống ăn mòn, tuổi thọ 25+ năm."
+              eyebrow={cms.text("eyebrow07", "08 — Khung giá đỡ")}
+              title={cms.text("title07", "Hệ khung giá đỡ nhôm – inox")}
+              desc={cms.text("desc07", "Chịu lực, chống ăn mòn, tuổi thọ 25+ năm.")}
             />
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {racking.map((r) => (
@@ -1038,9 +1131,9 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Wrench}
-              eyebrow="09 — Vật tư phụ"
-              title="Vật tư phụ thi công"
-              desc=""
+              eyebrow={cms.text("eyebrow08", "09 — Vật tư phụ")}
+              title={cms.text("title08", "Vật tư phụ thi công")}
+              desc={cms.text("desc08", "")}
             />
             <div className="flex flex-wrap justify-center gap-3">
               {accessories.map((a) => (
@@ -1060,9 +1153,9 @@ function VatTuPage() {
           <div className="container mx-auto px-4 lg:px-8">
             <SectionHeader
               icon={Cpu}
-              eyebrow="10 — Giám sát & Smart Home"
-              title="Phụ kiện giám sát thông minh"
-              desc="Theo dõi sản lượng, cảnh báo sự cố 24/7 trên điện thoại."
+              eyebrow={cms.text("eyebrow09", "10 — Giám sát & Smart Home")}
+              title={cms.text("title09", "Phụ kiện giám sát thông minh")}
+              desc={cms.text("desc09", "Theo dõi sản lượng, cảnh báo sự cố 24/7 trên điện thoại.")}
             />
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {smart.map((s) => (
@@ -1082,9 +1175,14 @@ function VatTuPage() {
         <section className="py-24 bg-gradient-to-br from-primary/95 to-primary text-primary-foreground">
           <div className="container mx-auto px-4 lg:px-8">
             <div className="text-center max-w-3xl mx-auto">
-              <h2 className="text-3xl lg:text-5xl font-extrabold">Giải pháp đề xuất Solar Win</h2>
+              <h2 className="text-3xl lg:text-5xl font-extrabold">
+                {cms.text("text56", "Giải pháp đề xuất Solar Win")}
+              </h2>
               <p className="mt-4 text-primary-foreground/85">
-                Bốn cấu hình tiêu chuẩn cho mọi nhu cầu – từ tiết kiệm điện đến biệt thự cao cấp.
+                {cms.text(
+                  "text57",
+                  "Bốn cấu hình tiêu chuẩn cho mọi nhu cầu – từ tiết kiệm điện đến biệt thự cao cấp.",
+                )}
               </p>
             </div>
             <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -1104,24 +1202,27 @@ function VatTuPage() {
 
             <div className="mt-12 flex flex-wrap justify-center gap-3">
               <a
-                href="#quote"
+                href="/#quote"
                 className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-charcoal text-white font-semibold shadow-elevated hover:scale-105 transition-transform"
               >
-                <Phone className="w-4 h-4" /> Nhận báo giá
+                <Phone className="w-4 h-4" />
+                {cms.text("text58", " Nhận báo giá")}
               </a>
               <a
-                href="https://www.facebook.com/DienmattroiSolarwin.vn"
+                href={cms.contact("facebook", "https://www.facebook.com/DienmattroiSolarwin.vn")}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-white text-primary font-semibold hover:scale-105 transition-transform"
               >
-                <MessageSquare className="w-4 h-4" /> Tư vấn miễn phí
+                <MessageSquare className="w-4 h-4" />
+                {cms.text("text59", " Tư vấn miễn phí")}
               </a>
               <a
-                href="tel:0972545686"
+                href={cms.contact("phoneSecondary", "0972545686", "tel:")}
                 className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-solar text-charcoal font-semibold hover:scale-105 transition-transform"
               >
-                <MessageCircle className="w-4 h-4" /> Kỹ thuật Solar Win
+                <MessageCircle className="w-4 h-4" />
+                {cms.text("text60", " Kỹ thuật Solar Win")}
               </a>
             </div>
           </div>

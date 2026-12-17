@@ -1,12 +1,20 @@
+import { useSiteContent, ManagedImage } from "@/lib/content/site";
 import heroImg from "@/assets/hero-solar.jpg";
 import { ArrowRight, Phone, Sparkles } from "lucide-react";
 
 export function Hero() {
+  const cms = useSiteContent("Hero");
+  const media_heroImg = cms.image(
+    "Hero.featured.hero",
+    heroImg,
+    "Hệ thống điện mặt trời Solar Win trên mái nhà hiện đại",
+  );
   return (
     <section id="top" className="relative min-h-[100svh] flex items-center overflow-hidden">
-      <img
-        src={heroImg}
-        alt="Hệ thống điện mặt trời Solar Win trên mái nhà hiện đại"
+      <ManagedImage
+        src={media_heroImg.src}
+        fallbackSrc={media_heroImg.fallbackSrc}
+        alt={media_heroImg.alt}
         width={1920}
         height={1080}
         className="absolute inset-0 w-full h-full object-cover"
@@ -19,17 +27,21 @@ export function Hero() {
         <div className="max-w-3xl text-white animate-fade-up">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur border border-white/20 text-sm font-medium">
             <Sparkles className="w-4 h-4 text-solar" />
-            Năng lượng sạch · Tiết kiệm bền vững
+            {cms.text("text01", "Năng lượng sạch · Tiết kiệm bền vững")}
           </span>
 
           <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.05]">
-            Tiết Kiệm Đến <span className="text-gradient-sun">90% Tiền Điện</span> Với Giải Pháp
-            Điện Mặt Trời <span className="text-solar">Solar Win</span>
+            {cms.text("text02", "Tiết Kiệm Đến ")}
+            <span className="text-gradient-sun">{cms.text("text03", "90% Tiền Điện")}</span>
+            {cms.text("text04", " Với Giải Pháp Điện Mặt Trời ")}
+            <span className="text-solar">{cms.text("text05", "Solar Win")}</span>
           </h1>
 
           <p className="mt-6 text-lg lg:text-xl text-white/85 max-w-2xl">
-            Tư vấn – thiết kế – thi công trọn gói hệ thống điện năng lượng mặt trời cho hộ gia đình
-            và doanh nghiệp tại Nghệ An và các tỉnh lân cận. Thiết bị chính hãng, bảo hành dài hạn.
+            {cms.text(
+              "text06",
+              "Tư vấn – thiết kế – thi công trọn gói hệ thống điện năng lượng mặt trời cho hộ gia đình và doanh nghiệp tại Nghệ An và các tỉnh lân cận. Thiết bị chính hãng, bảo hành dài hạn.",
+            )}
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -37,14 +49,15 @@ export function Hero() {
               href="#quote"
               className="inline-flex items-center gap-2 h-14 px-7 rounded-full bg-gradient-sun text-charcoal font-bold shadow-solar hover:scale-105 transition-transform"
             >
-              Nhận Báo Giá Miễn Phí
+              {cms.text("text07", "Nhận Báo Giá Miễn Phí")}
               <ArrowRight className="w-5 h-5" />
             </a>
             <a
-              href="tel:0868888826"
+              href={cms.contact("phonePrimary", "0868888826", "tel:")}
               className="inline-flex items-center gap-2 h-14 px-7 rounded-full bg-white/10 backdrop-blur border-2 border-white/30 text-white font-semibold hover:bg-white/20 transition-colors"
             >
-              <Phone className="w-5 h-5" /> Liên Hệ Ngay
+              <Phone className="w-5 h-5" />
+              {cms.text("text08", " Liên Hệ Ngay")}
             </a>
           </div>
 
@@ -64,7 +77,7 @@ export function Hero() {
       </div>
 
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/70 text-xs animate-bounce">
-        ↓ Cuộn xuống khám phá
+        {cms.text("text09", "↓ Cuộn xuống khám phá")}
       </div>
     </section>
   );

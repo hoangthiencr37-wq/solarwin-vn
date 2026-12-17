@@ -1,7 +1,8 @@
+import { useSiteContent } from "@/lib/content/site";
 import { useState } from "react";
 import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
 
-const items = [
+const base_items = [
   {
     name: "Anh Nguyễn Văn Hùng",
     role: "Chủ hộ – TP. Vinh",
@@ -25,20 +26,24 @@ const items = [
 ];
 
 export function Testimonials() {
+  const cms = useSiteContent("Testimonials");
+  const items = cms.list("items", base_items);
   const [i, setI] = useState(0);
   const prev = () => setI((p) => (p - 1 + items.length) % items.length);
   const next = () => setI((p) => (p + 1) % items.length);
-  const t = items[i];
+  const t = items[i % Math.max(1, items.length)];
+  if (!t) return null;
 
   return (
     <section id="testimonials" className="py-20 lg:py-28 bg-secondary/50">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
           <span className="text-sm font-semibold text-primary uppercase tracking-wider">
-            Đánh giá khách hàng
+            {cms.text("text01", "Đánh giá khách hàng")}
           </span>
           <h2 className="mt-3 text-3xl lg:text-5xl font-bold">
-            Niềm tin từ <span className="text-gradient-sun">hàng nghìn khách hàng</span>
+            {cms.text("text02", "Niềm tin từ ")}
+            <span className="text-gradient-sun">{cms.text("text03", "hàng nghìn khách hàng")}</span>
           </h2>
         </div>
 

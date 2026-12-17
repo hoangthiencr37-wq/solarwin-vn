@@ -13,6 +13,7 @@ import { QuoteForm } from "@/components/site/QuoteForm";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
 import { FloatingActions } from "@/components/site/FloatingActions";
+import { useSiteSeo } from "@/lib/content/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -74,6 +75,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  useSiteSeo("Home");
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header transparent />

@@ -1,3 +1,4 @@
+import { useSiteContent } from "@/lib/content/site";
 import { useState } from "react";
 import { Phone, X } from "lucide-react";
 import zaloIcon from "@/assets/real/zalo.png";
@@ -5,6 +6,7 @@ import facebookLogo from "@/assets/real/facebook_logo.png";
 import zaloQr from "@/assets/real/zalo_qr.png";
 
 export function FloatingActions() {
+  const cms = useSiteContent("FloatingActions");
   const [showZaloModal, setShowZaloModal] = useState(false);
 
   return (
@@ -21,7 +23,7 @@ export function FloatingActions() {
 
         {/* Facebook Button */}
         <a
-          href="https://www.facebook.com/DienmattroiSolarwin.vn"
+          href={cms.contact("facebook", "https://www.facebook.com/DienmattroiSolarwin.vn")}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Facebook Solar Win"
@@ -32,7 +34,7 @@ export function FloatingActions() {
 
         {/* Phone Call Button */}
         <a
-          href="tel:0868888826"
+          href={cms.contact("phonePrimary", "0868888826", "tel:")}
           aria-label="Gọi ngay"
           className="w-14 h-14 rounded-full bg-primary grid place-items-center text-primary-foreground shadow-glow animate-float-pulse"
         >
@@ -60,21 +62,17 @@ export function FloatingActions() {
 
             {/* Title */}
             <h3 className="text-white text-lg font-bold text-center">
-              Kết nối Zalo Solar Win
+              {cms.text("text01", "Kết nối Zalo Solar Win")}
             </h3>
-            
+
             {/* Description */}
             <p className="mt-2 text-xs text-white/60 text-center leading-relaxed">
-              Quét mã QR bằng ứng dụng Zalo để chat trực tiếp
+              {cms.text("text02", "Quét mã QR bằng ứng dụng Zalo để chat trực tiếp")}
             </p>
 
             {/* QR Code */}
             <div className="mt-5 w-full aspect-square bg-white rounded-2xl p-4 flex items-center justify-center shadow-inner overflow-hidden">
-              <img
-                src={zaloQr}
-                alt="Zalo QR Code"
-                className="w-full h-full object-contain"
-              />
+              <img src={zaloQr} alt="Zalo QR Code" className="w-full h-full object-contain" />
             </div>
           </div>
         </div>

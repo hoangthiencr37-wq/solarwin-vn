@@ -1,0 +1,2102 @@
+{
+  "entries": [
+    {
+      "id": "Hero.featured.hero",
+      "section": "Hero",
+      "group": "featured",
+      "title": "Ảnh banner",
+      "fields": {},
+      "asset": "src/assets/hero-solar.jpg",
+      "alt": "Hệ thống điện mặt trời Solar Win trên mái nhà hiện đại",
+      "position": 0
+    },
+    {
+      "id": "Hero.copy",
+      "section": "Hero",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Năng lượng sạch · Tiết kiệm bền vững",
+        "text02": "Tiết Kiệm Đến ",
+        "text03": "90% Tiền Điện",
+        "text04": " Với Giải Pháp Điện Mặt Trời ",
+        "text05": "Solar Win",
+        "text06": "Tư vấn – thiết kế – thi công trọn gói hệ thống điện năng lượng mặt trời cho hộ gia đình và doanh nghiệp tại Nghệ An và các tỉnh lân cận. Thiết bị chính hãng, bảo hành dài hạn.",
+        "text07": "Nhận Báo Giá Miễn Phí",
+        "text08": " Liên Hệ Ngay",
+        "text09": "↓ Cuộn xuống khám phá"
+      },
+      "position": 0
+    },
+    {
+      "id": "About.benefits.1",
+      "section": "About",
+      "group": "benefits",
+      "title": "Tiết kiệm chi phí",
+      "fields": {
+        "title": "Tiết kiệm chi phí",
+        "desc": "Giảm đến 90% tiền điện hàng tháng cho hộ gia đình và doanh nghiệp."
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "About.benefits.2",
+      "section": "About",
+      "group": "benefits",
+      "title": "Chủ động nguồn điện",
+      "fields": {
+        "title": "Chủ động nguồn điện",
+        "desc": "Hệ thống lưu trữ và inverter hybrid chống mất điện 24/7."
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "About.benefits.3",
+      "section": "About",
+      "group": "benefits",
+      "title": "Bảo vệ môi trường",
+      "fields": {
+        "title": "Bảo vệ môi trường",
+        "desc": "Giảm phát thải CO₂, góp phần xây dựng tương lai xanh."
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "About.benefits.4",
+      "section": "About",
+      "group": "benefits",
+      "title": "Tăng giá trị công trình",
+      "fields": {
+        "title": "Tăng giá trị công trình",
+        "desc": "Nâng tầm bất động sản với công nghệ năng lượng hiện đại."
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "About.benefits.5",
+      "section": "About",
+      "group": "benefits",
+      "title": "Hoàn vốn nhanh",
+      "fields": {
+        "title": "Hoàn vốn nhanh",
+        "desc": "Thời gian hoàn vốn trung bình chỉ 4–5 năm, lợi nhuận 20+ năm."
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "About.copy",
+      "section": "About",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Về Solar Win",
+        "text02": "Đối tác tin cậy của",
+        "text03": "hàng nghìn gia đình Việt",
+        "text04": "Solar Win",
+        "text05": " là đơn vị chuyên tư vấn và thi công điện năng lượng mặt trời tại",
+        "text06": "Vinh – Nghệ An",
+        "text07": " và các tỉnh lân cận. Chúng tôi cam kết sản phẩm chính hãng, thi công đúng tiêu chuẩn kỹ thuật, bảo hành dài hạn và hỗ trợ kỹ thuật trọn đời.",
+        "text08": "Với phương châm ",
+        "text09": "\"Dựng xây tổ ấm Việt\"",
+        "text10": ", mỗi công trình của Solar Win là một cam kết về chất lượng, an toàn và hiệu quả lâu dài."
+      },
+      "position": 0
+    },
+    {
+      "id": "Services.services.1",
+      "section": "Services",
+      "group": "services",
+      "title": "Điện mặt trời hộ gia đình",
+      "fields": {
+        "title": "Điện mặt trời hộ gia đình",
+        "desc": "Hệ thống 3kWp – 20kWp tối ưu cho mái nhà. Tiết kiệm tới 90% hoá đơn điện."
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Services.services.2",
+      "section": "Services",
+      "group": "services",
+      "title": "Điện mặt trời doanh nghiệp",
+      "fields": {
+        "title": "Điện mặt trời doanh nghiệp",
+        "desc": "Giải pháp công suất lớn cho nhà xưởng, văn phòng, khu công nghiệp."
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Services.services.3",
+      "section": "Services",
+      "group": "services",
+      "title": "Hệ thống pin lưu trữ",
+      "fields": {
+        "title": "Hệ thống pin lưu trữ",
+        "desc": "Pin Lithium dung lượng cao, kết hợp inverter hybrid chống mất điện."
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Services.services.4",
+      "section": "Services",
+      "group": "services",
+      "title": "Trạm sạc xe điện",
+      "fields": {
+        "title": "Trạm sạc xe điện",
+        "desc": "Lắp đặt trạm sạc AC/DC cho hộ gia đình, văn phòng và bãi xe công cộng."
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Services.services.5",
+      "section": "Services",
+      "group": "services",
+      "title": "Bảo trì & nâng cấp",
+      "fields": {
+        "title": "Bảo trì & nâng cấp",
+        "desc": "Vệ sinh tấm pin, kiểm tra inverter, nâng cấp công suất theo nhu cầu."
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Services.copy",
+      "section": "Services",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Dịch vụ",
+        "text02": "Giải pháp ",
+        "text03": "trọn gói",
+        "text04": " – một điểm đến",
+        "text05": "Từ tư vấn, thiết kế, thi công đến bảo trì – Solar Win đồng hành cùng bạn trọn vòng đời hệ thống.",
+        "text06": "Tìm hiểu thêm →"
+      },
+      "position": 0
+    },
+    {
+      "id": "Projects.projects.1",
+      "section": "Projects",
+      "group": "projects",
+      "title": "Gia đình anh Hùng",
+      "fields": {
+        "title": "Gia đình anh Hùng",
+        "power": "10 kWp",
+        "location": "TP. Vinh, Nghệ An",
+        "output": "1.350 kWh/tháng",
+        "saving": "Tiết kiệm 3,2 triệu/tháng"
+      },
+      "asset": "src/assets/real/mai_nha_pho.jpg",
+      "alt": "Gia đình anh Hùng",
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Projects.projects.2",
+      "section": "Projects",
+      "group": "projects",
+      "title": "Nhà xưởng may mặc Hoàng Gia",
+      "fields": {
+        "title": "Nhà xưởng may mặc Hoàng Gia",
+        "power": "250 kWp",
+        "location": "KCN Bắc Vinh",
+        "output": "32.000 kWh/tháng",
+        "saving": "Tiết kiệm 78 triệu/tháng"
+      },
+      "asset": "src/assets/real/Nhà xưởng may mặc Hoàng Gia.png",
+      "alt": "Nhà xưởng may mặc Hoàng Gia",
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Projects.projects.3",
+      "section": "Projects",
+      "group": "projects",
+      "title": "Lắp đặt cho trang trại gà",
+      "fields": {
+        "title": "Lắp đặt cho trang trại gà",
+        "power": "20 kWp",
+        "location": "Nghệ An",
+        "output": "2.700 kWh/tháng",
+        "saving": "Tiết kiệm 6,5 triệu/tháng"
+      },
+      "asset": "src/assets/real/lapdattraiga.jpg",
+      "alt": "Lắp đặt cho trang trại gà",
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Projects.projects.4",
+      "section": "Projects",
+      "group": "projects",
+      "title": "Hệ thống lưu trữ gia đình",
+      "fields": {
+        "title": "Hệ thống lưu trữ gia đình",
+        "power": "8 kWp + 15 kWh",
+        "location": "Diễn Châu, Nghệ An",
+        "output": "1.080 kWh/tháng",
+        "saving": "Backup 12 giờ mất điện"
+      },
+      "asset": "src/assets/real/z7910630825600_3eec94885632d4568239b97536fedb0a.jpg",
+      "alt": "Hệ thống lưu trữ gia đình",
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Projects.copy",
+      "section": "Projects",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Dự án tiêu biểu",
+        "text02": "Hàng trăm công trình ",
+        "text03": "đã vận hành",
+        "text04": "Mỗi dự án là một câu chuyện về tiết kiệm và sự tin tưởng. Khám phá những công trình tiêu biểu Solar Win đã thực hiện.",
+        "text05": " Địa điểm",
+        "text06": " Sản lượng",
+        "text07": " Hiệu quả"
+      },
+      "position": 0
+    },
+    {
+      "id": "Gallery.photos.1",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Hệ áp mái biệt thự – TP. Vinh",
+      "fields": {
+        "title": "Hệ áp mái biệt thự – TP. Vinh",
+        "tag": "Mái nhà phố"
+      },
+      "asset": "src/assets/real/mai_nha_pho.jpg",
+      "alt": "Hệ áp mái biệt thự – TP. Vinh",
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Gallery.photos.2",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Mái canopy solar – HT Hotel",
+      "fields": {
+        "title": "Mái canopy solar – HT Hotel",
+        "tag": "Khách sạn"
+      },
+      "asset": "src/assets/real/Mái canopy solar – HT Hotel.jpg",
+      "alt": "Mái canopy solar – HT Hotel",
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Gallery.photos.3",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Inverter SolaX + Pin Pylontech",
+      "fields": {
+        "title": "Inverter SolaX + Pin Pylontech",
+        "tag": "Hybrid + Lưu trữ"
+      },
+      "asset": "src/assets/real/z7910630825600_3eec94885632d4568239b97536fedb0a.jpg",
+      "alt": "Inverter SolaX + Pin Pylontech",
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Gallery.photos.4",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Tủ điện Solar – Inverter – Pin",
+      "fields": {
+        "title": "Tủ điện Solar – Inverter – Pin",
+        "tag": "Hệ trọn gói"
+      },
+      "asset": "src/assets/real/z7910630825704_a4f39c31b93124a61be6787d47c4e478.jpg",
+      "alt": "Tủ điện Solar – Inverter – Pin",
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Gallery.photos.5",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Hybrid AUXSOL + Lithium Valley",
+      "fields": {
+        "title": "Hybrid AUXSOL + Lithium Valley",
+        "tag": "Backup gia đình"
+      },
+      "asset": "src/assets/real/Hybrid AUXSOL + Lithium Valley.png",
+      "alt": "Hybrid AUXSOL + Lithium Valley",
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Gallery.photos.6",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "SolaX + 2 Pin Pylontech song song",
+      "fields": {
+        "title": "SolaX + 2 Pin Pylontech song song",
+        "tag": "Lưu trữ mở rộng"
+      },
+      "asset": "src/assets/real/SolaX + 2 Pin Pylontech song song.jpg",
+      "alt": "SolaX + 2 Pin Pylontech song song",
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Gallery.photos.7",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Dự án HT Hotel & Coffee",
+      "fields": {
+        "title": "Dự án HT Hotel & Coffee",
+        "tag": "Doanh nghiệp"
+      },
+      "asset": "src/assets/real/ht_hotel_cf.jpg",
+      "alt": "Dự án HT Hotel & Coffee",
+      "base": 6,
+      "position": 6
+    },
+    {
+      "id": "Gallery.photos.8",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "SolaX Hybrid + SIGEN",
+      "fields": {
+        "title": "SolaX Hybrid + SIGEN",
+        "tag": "Hộ gia đình"
+      },
+      "asset": "src/assets/real/SolaX Hybrid + SIGEN.jpg",
+      "alt": "SolaX Hybrid + SIGEN",
+      "base": 7,
+      "position": 7
+    },
+    {
+      "id": "Gallery.photos.9",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Hệ Hybrid Lithium Valley",
+      "fields": {
+        "title": "Hệ Hybrid Lithium Valley",
+        "tag": "Backup gia đình"
+      },
+      "asset": "src/assets/real/Hệ Hybrid Lithium Valley.png",
+      "alt": "Hệ Hybrid Lithium Valley",
+      "base": 8,
+      "position": 8
+    },
+    {
+      "id": "Gallery.photos.10",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Inverter SolaX 5kW",
+      "fields": {
+        "title": "Inverter SolaX 5kW",
+        "tag": "Lắp đặt nội thất"
+      },
+      "asset": "src/assets/real/Inverter SolaX 5kW.jpg",
+      "alt": "Inverter SolaX 5kW",
+      "base": 9,
+      "position": 9
+    },
+    {
+      "id": "Gallery.photos.11",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Combo SIGEN",
+      "fields": {
+        "title": "Combo SIGEN",
+        "tag": "Hộ gia đình"
+      },
+      "asset": "src/assets/real/Combo SIGEN.jpg",
+      "alt": "Combo SIGEN",
+      "base": 10,
+      "position": 10
+    },
+    {
+      "id": "Gallery.photos.12",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Kỹ thuật Solar Win bàn giao",
+      "fields": {
+        "title": "Kỹ thuật Solar Win bàn giao",
+        "tag": "Đội ngũ kỹ thuật"
+      },
+      "asset": "src/assets/real/Kỹ thuật Solar Win bàn giao.jpg",
+      "alt": "Kỹ thuật Solar Win bàn giao",
+      "base": 11,
+      "position": 11
+    },
+    {
+      "id": "Gallery.photos.13",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Lắp inverter tại P. Vinh Phú",
+      "fields": {
+        "title": "Lắp inverter tại P. Vinh Phú",
+        "tag": "Hộ gia đình"
+      },
+      "asset": "src/assets/real/SolaX Hybrid + SIGEN.jpg",
+      "alt": "Lắp inverter tại P. Vinh Phú",
+      "base": 12,
+      "position": 12
+    },
+    {
+      "id": "Gallery.photos.14",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Giao Pylontech Fidus Battery",
+      "fields": {
+        "title": "Giao Pylontech Fidus Battery",
+        "tag": "Thiết bị chính hãng"
+      },
+      "asset": "src/assets/real/Giao Pylontech Fidus Battery.jpg",
+      "alt": "Giao Pylontech Fidus Battery",
+      "base": 13,
+      "position": 13
+    },
+    {
+      "id": "Gallery.photos.15",
+      "section": "Gallery",
+      "group": "photos",
+      "title": "Đấu nối MC4 chuẩn IP67",
+      "fields": {
+        "title": "Đấu nối MC4 chuẩn IP67",
+        "tag": "Thi công kỹ thuật"
+      },
+      "asset": "src/assets/real/Dau-noi-MC4-dien-nang-luong-mat-troi-la-gi.jpg",
+      "alt": "Đấu nối MC4 chuẩn IP67",
+      "base": 14,
+      "position": 14
+    },
+    {
+      "id": "Gallery.copy",
+      "section": "Gallery",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": " Hình ảnh thực tế",
+        "text02": "Công trình ",
+        "text03": "Solar Win",
+        "text04": " đã thi công",
+        "text05": "Hình ảnh thực tế tại các công trình hộ gia đình và doanh nghiệp – thiết bị chính hãng SolaX, Pylontech, Huawei, BYD, JA Solar.",
+        "text06": "Ảnh "
+      },
+      "position": 0
+    },
+    {
+      "id": "WhyUs.reasons.1",
+      "section": "WhyUs",
+      "group": "reasons",
+      "title": "Đội ngũ kỹ sư giàu kinh nghiệm",
+      "fields": {
+        "title": "Đội ngũ kỹ sư giàu kinh nghiệm",
+        "desc": "Hơn 50 kỹ sư & kỹ thuật viên được đào tạo bài bản, thi công hàng trăm công trình."
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "WhyUs.reasons.2",
+      "section": "WhyUs",
+      "group": "reasons",
+      "title": "Thi công đúng tiêu chuẩn",
+      "fields": {
+        "title": "Thi công đúng tiêu chuẩn",
+        "desc": "Tuân thủ TCVN, IEC quốc tế. An toàn điện và chống thấm tuyệt đối."
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "WhyUs.reasons.3",
+      "section": "WhyUs",
+      "group": "reasons",
+      "title": "Thiết bị chính hãng",
+      "fields": {
+        "title": "Thiết bị chính hãng",
+        "desc": "Phân phối tấm pin & inverter từ JA Solar, Longi, Huawei, Sungrow, Deye."
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "WhyUs.reasons.4",
+      "section": "WhyUs",
+      "group": "reasons",
+      "title": "Bảo hành lâu dài",
+      "fields": {
+        "title": "Bảo hành lâu dài",
+        "desc": "Pin 25 năm hiệu suất, inverter 10 năm, thi công 5 năm – cam kết bằng văn bản."
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "WhyUs.reasons.5",
+      "section": "WhyUs",
+      "group": "reasons",
+      "title": "Hỗ trợ kỹ thuật nhanh",
+      "fields": {
+        "title": "Hỗ trợ kỹ thuật nhanh",
+        "desc": "Hotline 24/7, kỹ thuật viên có mặt trong vòng 4 giờ tại Nghệ An."
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "WhyUs.stats.1",
+      "section": "WhyUs",
+      "group": "stats",
+      "title": "500+",
+      "fields": {
+        "k": "500+",
+        "v": "Công trình hoàn thành"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "WhyUs.stats.2",
+      "section": "WhyUs",
+      "group": "stats",
+      "title": "12 MWp",
+      "fields": {
+        "k": "12 MWp",
+        "v": "Tổng công suất lắp đặt"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "WhyUs.stats.3",
+      "section": "WhyUs",
+      "group": "stats",
+      "title": "98%",
+      "fields": {
+        "k": "98%",
+        "v": "Khách hàng hài lòng"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "WhyUs.stats.4",
+      "section": "WhyUs",
+      "group": "stats",
+      "title": "15M kWh",
+      "fields": {
+        "k": "15M kWh",
+        "v": "Sản lượng điện tạo ra/năm"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "WhyUs.copy",
+      "section": "WhyUs",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Tại sao chọn Solar Win",
+        "text02": "5 lý do khách hàng ",
+        "text03": "tin tưởng",
+        "text04": " chúng tôi"
+      },
+      "position": 0
+    },
+    {
+      "id": "Testimonials.items.1",
+      "section": "Testimonials",
+      "group": "items",
+      "title": "Anh Nguyễn Văn Hùng",
+      "fields": {
+        "name": "Anh Nguyễn Văn Hùng",
+        "role": "Chủ hộ – TP. Vinh",
+        "text": "Lắp 10kWp từ Solar Win, mỗi tháng tiền điện chỉ còn 200k thay vì 3,5 triệu. Đội thi công cực kỳ chuyên nghiệp, sạch sẽ."
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Testimonials.items.2",
+      "section": "Testimonials",
+      "group": "items",
+      "title": "Chị Trần Thị Lan",
+      "fields": {
+        "name": "Chị Trần Thị Lan",
+        "role": "Giám đốc nhà xưởng – KCN Bắc Vinh",
+        "text": "Hệ thống 250kWp giúp doanh nghiệp tiết kiệm 80 triệu/tháng. Hoàn vốn dự kiến chỉ trong 3,5 năm. Rất hài lòng!"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Testimonials.items.3",
+      "section": "Testimonials",
+      "group": "items",
+      "title": "Anh Lê Minh Đức",
+      "fields": {
+        "name": "Anh Lê Minh Đức",
+        "role": "Chủ villa – Cửa Lò",
+        "text": "Đầu tư hệ thống lưu trữ 15kWh, mất điện cả ngày vẫn dùng điều hoà thoải mái. Tư vấn tận tâm, hậu mãi tốt."
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Testimonials.items.4",
+      "section": "Testimonials",
+      "group": "items",
+      "title": "Chị Phạm Thị Hoa",
+      "fields": {
+        "name": "Chị Phạm Thị Hoa",
+        "role": "Chủ homestay – Diễn Châu",
+        "text": "Solar Win lắp đặt nhanh, đúng tiến độ. Giờ homestay quảng bá điểm cộng năng lượng xanh, khách quốc tế rất thích."
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Testimonials.copy",
+      "section": "Testimonials",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Đánh giá khách hàng",
+        "text02": "Niềm tin từ ",
+        "text03": "hàng nghìn khách hàng"
+      },
+      "position": 0
+    },
+    {
+      "id": "Contact.copy",
+      "section": "Contact",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Liên hệ",
+        "text02": "Sẵn sàng tư vấn ",
+        "label01": "Hotline 1",
+        "label02": "Hotline 2",
+        "label03": "Email",
+        "label04": "Showroom",
+        "label05": "Giờ làm việc",
+        "title01": "Bản đồ Solar Win"
+      },
+      "position": 0
+    },
+    {
+      "id": "Footer.copy",
+      "section": "Footer",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Solar",
+        "text02": "Win",
+        "text03": "Dựng xây tổ ấm Việt",
+        "text04": "Solar Win – Chuyên tư vấn, thiết kế và thi công điện năng lượng mặt trời tại Nghệ An và các tỉnh lân cận.",
+        "text05": "Dịch vụ",
+        "text06": "Điện mặt trời hộ gia đình",
+        "text07": "Điện mặt trời doanh nghiệp",
+        "text08": "Pin lưu trữ – Hybrid",
+        "text09": "Trạm sạc xe điện",
+        "text10": "Bảo trì & nâng cấp",
+        "text11": "Liên kết",
+        "text12": "Giới thiệu",
+        "text13": "Dự án",
+        "text14": "Tại sao chọn",
+        "text15": "Đánh giá",
+        "text16": "Báo giá",
+        "text17": "Liên hệ",
+        "text18": " Đường/72m Vòng xuyến, Vinh Hưng, Nghệ An 43000, Việt Nam",
+        "text19": " Solar Win. Tất cả quyền được bảo lưu.",
+        "text20": "Điện mặt trời Nghệ An · Inverter Hybrid · Pin lưu trữ"
+      },
+      "position": 0
+    },
+    {
+      "id": "Header.links.1",
+      "section": "Header",
+      "group": "links",
+      "title": "Giới thiệu",
+      "fields": {
+        "href": "/#about",
+        "label": "Giới thiệu"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Header.links.2",
+      "section": "Header",
+      "group": "links",
+      "title": "Dịch vụ",
+      "fields": {
+        "href": "/#services",
+        "label": "Dịch vụ"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Header.links.3",
+      "section": "Header",
+      "group": "links",
+      "title": "Dự án",
+      "fields": {
+        "href": "/#projects",
+        "label": "Dự án"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Header.links.4",
+      "section": "Header",
+      "group": "links",
+      "title": "Hình ảnh",
+      "fields": {
+        "href": "/#gallery",
+        "label": "Hình ảnh"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Header.links.5",
+      "section": "Header",
+      "group": "links",
+      "title": "Vật tư",
+      "fields": {
+        "href": "/vat-tu",
+        "label": "Vật tư"
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Header.links.6",
+      "section": "Header",
+      "group": "links",
+      "title": "Đánh giá",
+      "fields": {
+        "href": "/#testimonials",
+        "label": "Đánh giá"
+      },
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Header.links.7",
+      "section": "Header",
+      "group": "links",
+      "title": "Liên hệ",
+      "fields": {
+        "href": "/#contact",
+        "label": "Liên hệ"
+      },
+      "base": 6,
+      "position": 6
+    },
+    {
+      "id": "Header.copy",
+      "section": "Header",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Dựng xây",
+        "text02": "tổ ấm Việt",
+        "text03": "Nhận báo giá",
+        "text04": "Nhận báo giá miễn phí"
+      },
+      "position": 0
+    },
+    {
+      "id": "FloatingActions.copy",
+      "section": "FloatingActions",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Kết nối Zalo Solar Win",
+        "text02": "Quét mã QR bằng ứng dụng Zalo để chat trực tiếp"
+      },
+      "position": 0
+    },
+    {
+      "id": "QuoteForm.copy",
+      "section": "QuoteForm",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Báo giá miễn phí",
+        "text02": "Tính toán ",
+        "text03": "giải pháp riêng",
+        "text04": " cho bạn",
+        "text05": "Để lại thông tin, đội ngũ kỹ sư Solar Win sẽ khảo sát, tư vấn miễn phí và gửi báo giá chi tiết trong vòng 24 giờ.",
+        "label01": "Họ và tên *",
+        "placeholder01": "Nguyễn Văn A",
+        "label02": "Số điện thoại *",
+        "placeholder02": "0868 888 826",
+        "label03": "Địa chỉ lắp đặt *",
+        "placeholder03": "Phường, Thành phố Vinh",
+        "label04": "Tiền điện hàng tháng",
+        "placeholder04": "VD: 2.000.000đ",
+        "text06": "Nhu cầu lắp đặt",
+        "text07": "Hộ gia đình",
+        "text08": "Doanh nghiệp / Nhà xưởng",
+        "text09": "Pin lưu trữ / Hybrid",
+        "text10": "Trạm sạc xe điện",
+        "text11": "Bảo trì hệ thống",
+        "text12": "Lời nhắn / Yêu cầu thêm",
+        "placeholder05": "Nhập thêm ghi chú hoặc yêu cầu cụ thể của bạn...",
+        "text13": "Gửi yêu cầu báo giá ",
+        "text14": "Bằng việc gửi, bạn đồng ý cho Solar Win liên hệ tư vấn về dịch vụ."
+      },
+      "position": 0
+    },
+    {
+      "id": "SolarCalculator.copy",
+      "section": "SolarCalculator",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": "Công cụ trực quan",
+        "text02": "Tính Toán Tiết Kiệm ",
+        "text03": "Điện Mặt Trời",
+        "text04": "Ước tính công suất lắp đặt tối ưu, sản lượng điện tạo ra và dự báo tài chính tiết kiệm trong 15 năm cho ngôi nhà hoặc doanh nghiệp của bạn tại Nghệ An.",
+        "text05": "1. Loại hình công trình",
+        "text06": "🏡 Hộ gia đình",
+        "text07": "🏭 Doanh nghiệp",
+        "text08": "2. Tiền điện trung bình hàng tháng",
+        "text09": "3. Giải pháp lắp đặt đề xuất",
+        "text10": "Hệ Hybrid (Có pin lưu trữ Lithium)",
+        "text11": "Khuyên dùng",
+        "text12": "Hoạt động ổn định cả khi mất điện 24/7. Tối ưu sử dụng năng lượng tự sản tự tiêu vào ban đêm.",
+        "text13": "Hệ Hòa Lưới (Không lưu trữ)",
+        "text14": "Chi phí lắp đặt rẻ nhất, thời gian hoàn vốn cực nhanh (4 - 5 năm). Tự động ngắt khi lưới điện gặp sự cố.",
+        "text15": "Áp dụng cấu hình & Nhận báo giá chi tiết",
+        "text16": "Công suất đề xuất",
+        "text17": "kWp",
+        "text18": "Pin & Diện tích mái",
+        "text19": " tấm pin (580Wp)",
+        "text20": "Diện tích cần: ~",
+        "text21": " m²",
+        "text22": "Sản lượng điện phát",
+        "text23": "kWh/tháng",
+        "text24": "Tiết kiệm hàng năm",
+        "text25": "/năm",
+        "text26": "Mức đầu tư dự kiến",
+        "text27": " triệu",
+        "text28": "Đã bao gồm trọn gói thi công",
+        "text29": "Thời gian hoàn vốn",
+        "text30": "năm",
+        "text31": "Lợi nhuận 20+ năm sau hoàn vốn",
+        "text32": "📈 Biểu đồ so sánh chi phí tích lũy (15 năm)",
+        "text33": "Điểm giao nhau là thời điểm hoàn vốn. Sau đó, hệ thống đem lại lợi nhuận hoàn toàn miễn phí. (Giá điện lưới giả định tăng 3%/năm)",
+        "text34": "Đang vẽ biểu đồ tài chính...",
+        "text35": "Dự báo tổng tiền tiết kiệm được sau 20 năm vận hành",
+        "text36": "Khoảng ",
+        "text37": " (Đã khấu trừ chi phí lắp đặt ban đầu)",
+        "text38": "* Ước tính dựa trên sản lượng phát điện tiêu chuẩn của tấm pin mặt trời bảo hành hiệu suất 25 năm và tốc độ tăng giá điện lưới EVN trung bình hàng năm."
+      },
+      "position": 0
+    },
+    {
+      "id": "Catalog.panels.1",
+      "section": "Catalog",
+      "group": "panels",
+      "title": "JA Solar",
+      "fields": {
+        "brand": "JA Solar",
+        "origin": "Trung Quốc",
+        "power": "550 – 620Wp",
+        "cell": "N-Type TOPCon / Mono PERC",
+        "eff": "21.5 – 22.5%",
+        "warrantyP": "15 năm",
+        "warrantyE": "30 năm (≥87.4%)",
+        "pros": "Hiệu suất cao, bền, giá cạnh tranh",
+        "cons": "Cần kỹ thuật lắp chuẩn",
+        "rating": 5
+      },
+      "asset": "src/assets/real/vat_tu/JA Solar.webp",
+      "alt": "JA Solar",
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.panels.2",
+      "section": "Catalog",
+      "group": "panels",
+      "title": "LONGi Solar",
+      "fields": {
+        "brand": "LONGi Solar",
+        "origin": "Trung Quốc",
+        "power": "550 – 620Wp",
+        "cell": "Hi-MO 6 / Hi-MO 7 N-Type",
+        "eff": "22.0 – 22.8%",
+        "warrantyP": "15 năm",
+        "warrantyE": "30 năm",
+        "pros": "Top 1 thế giới, công nghệ Hi-MO mới",
+        "cons": "Giá cao hơn JA",
+        "rating": 5
+      },
+      "asset": "src/assets/real/vat_tu/LONGi Solar.webp",
+      "alt": "LONGi Solar",
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.panels.3",
+      "section": "Catalog",
+      "group": "panels",
+      "title": "Jinko Solar",
+      "fields": {
+        "brand": "Jinko Solar",
+        "origin": "Trung Quốc",
+        "power": "545 – 620Wp",
+        "cell": "Tiger Neo N-Type",
+        "eff": "21.8 – 22.5%",
+        "warrantyP": "12-15 năm",
+        "warrantyE": "30 năm",
+        "pros": "Tiger Neo nổi tiếng, ổn định",
+        "cons": "Hàng giả nhiều, cần đại lý uy tín",
+        "rating": 5
+      },
+      "asset": "src/assets/real/vat_tu/Jinko Solar.webp",
+      "alt": "Jinko Solar",
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.panels.4",
+      "section": "Catalog",
+      "group": "panels",
+      "title": "Trina Solar",
+      "fields": {
+        "brand": "Trina Solar",
+        "origin": "Trung Quốc",
+        "power": "550 – 605Wp",
+        "cell": "Vertex N-Type",
+        "eff": "21.5 – 22.3%",
+        "warrantyP": "12 năm",
+        "warrantyE": "25 năm",
+        "pros": "Thương hiệu Tier 1 lâu đời",
+        "cons": "Mẫu mã ít đa dạng",
+        "rating": 4
+      },
+      "asset": "src/assets/real/vat_tu/Trina Solar.webp",
+      "alt": "Trina Solar",
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.panels.5",
+      "section": "Catalog",
+      "group": "panels",
+      "title": "Canadian Solar",
+      "fields": {
+        "brand": "Canadian Solar",
+        "origin": "Canada/TQ",
+        "power": "550 – 600Wp",
+        "cell": "HiKu / TOPHiKu N-Type",
+        "eff": "21.3 – 22.0%",
+        "warrantyP": "12 năm",
+        "warrantyE": "25 năm",
+        "pros": "Thương hiệu Bắc Mỹ, chất lượng tốt",
+        "cons": "Giá nhỉnh hơn mặt bằng",
+        "rating": 4
+      },
+      "asset": "src/assets/real/vat_tu/Canadian Solar.webp",
+      "alt": "Canadian Solar",
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.inverters.1",
+      "section": "Catalog",
+      "group": "inverters",
+      "title": "Solis",
+      "fields": {
+        "brand": "Solis",
+        "type": "On-grid / Hybrid",
+        "power": "3 – 110kW",
+        "warranty": "5-10 năm",
+        "eff": "98.3%",
+        "ip": "IP66",
+        "pros": "Bền, ổn định, hậu mãi tốt",
+        "cons": "App giám sát cơ bản"
+      },
+      "asset": "src/assets/real/vat_tu/Solis.webp",
+      "alt": "Solis",
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.inverters.2",
+      "section": "Catalog",
+      "group": "inverters",
+      "title": "Huawei",
+      "fields": {
+        "brand": "Huawei",
+        "type": "On-grid / Hybrid Luna",
+        "power": "3 – 100kW",
+        "warranty": "10 năm",
+        "eff": "98.6%",
+        "ip": "IP65",
+        "pros": "AI tối ưu, chống cháy, app SUN2000 mạnh",
+        "cons": "Giá cao"
+      },
+      "asset": "src/assets/real/vat_tu/Huawei biến tần.jpg",
+      "alt": "Huawei",
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.inverters.3",
+      "section": "Catalog",
+      "group": "inverters",
+      "title": "SolaX",
+      "fields": {
+        "brand": "SolaX",
+        "type": "Hybrid X1/X3",
+        "power": "3 – 30kW",
+        "warranty": "5-10 năm",
+        "eff": "98.0%",
+        "ip": "IP65",
+        "pros": "Tương thích pin tốt, EPS dự phòng nhanh",
+        "cons": "Nhiều dòng dễ chọn nhầm"
+      },
+      "asset": "src/assets/real/vat_tu/SolaX.png",
+      "alt": "SolaX",
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.inverters.4",
+      "section": "Catalog",
+      "group": "inverters",
+      "title": "Sungrow",
+      "fields": {
+        "brand": "Sungrow",
+        "type": "On-grid / Hybrid SH",
+        "power": "3 – 250kW",
+        "warranty": "10 năm",
+        "eff": "98.4%",
+        "ip": "IP66",
+        "pros": "Top thế giới về inverter, bền bỉ",
+        "cons": "Cấu hình hybrid khó hơn"
+      },
+      "asset": "src/assets/real/vat_tu/Sungrow.png",
+      "alt": "Sungrow",
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.inverters.5",
+      "section": "Catalog",
+      "group": "inverters",
+      "title": "Growatt",
+      "fields": {
+        "brand": "Growatt",
+        "type": "On-grid / Hybrid SPH",
+        "power": "3 – 50kW",
+        "warranty": "5-10 năm",
+        "eff": "97.6%",
+        "ip": "IP65",
+        "pros": "Giá rẻ, phổ biến, dễ thay thế",
+        "cons": "Tuổi thọ trung bình"
+      },
+      "asset": "src/assets/real/vat_tu/Growatt.jpg",
+      "alt": "Growatt",
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.inverters.6",
+      "section": "Catalog",
+      "group": "inverters",
+      "title": "Deye",
+      "fields": {
+        "brand": "Deye",
+        "type": "Hybrid Single/3 pha",
+        "power": "3 – 50kW",
+        "warranty": "5-10 năm",
+        "eff": "97.6%",
+        "ip": "IP65",
+        "pros": "Hybrid mạnh, hỗ trợ off-grid tốt",
+        "cons": "App cần đăng ký SolarMan"
+      },
+      "asset": "src/assets/real/vat_tu/Deye.jpg",
+      "alt": "Deye",
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Catalog.pylontechModels.1",
+      "section": "Catalog",
+      "group": "pylontechModels",
+      "title": "Pylontech US3000C",
+      "fields": {
+        "name": "Pylontech US3000C",
+        "cap": "3.5 kWh",
+        "volt": "48V (LV)",
+        "chem": "LiFePO4",
+        "cycle": "≥6.000 chu kỳ",
+        "pros": [
+          "Giá hợp lý nhất phân khúc",
+          "Module nhỏ, dễ vận chuyển",
+          "Mở rộng song song dễ dàng"
+        ],
+        "use": "Hộ gia đình nhỏ, backup cơ bản"
+      },
+      "asset": "src/assets/real/vat_tu/Pylontech US3000C.jpg",
+      "alt": "Pylontech US3000C",
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.pylontechModels.2",
+      "section": "Catalog",
+      "group": "pylontechModels",
+      "title": "Pylontech US5000",
+      "fields": {
+        "name": "Pylontech US5000",
+        "cap": "4.8 kWh",
+        "volt": "48V (LV)",
+        "chem": "LiFePO4",
+        "cycle": "≥6.000 chu kỳ",
+        "pros": [
+          "Bán chạy nhất Việt Nam",
+          "Tương thích SolaX, Deye, Sungrow, Growatt",
+          "Hiệu suất xả 100% DOD"
+        ],
+        "use": "Hộ gia đình 5–15 kWh"
+      },
+      "asset": "src/assets/real/vat_tu/Pylontech US5000C.jpg",
+      "alt": "Pylontech US5000",
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.pylontechModels.3",
+      "section": "Catalog",
+      "group": "pylontechModels",
+      "title": "Pylontech Fidus Plus 16 kWh",
+      "fields": {
+        "name": "Pylontech Fidus Plus 16 kWh",
+        "cap": "16 kWh",
+        "volt": "48V (LV)",
+        "chem": "LiFePO4",
+        "cycle": "≥6.000 chu kỳ",
+        "pros": [
+          "Thiết kế dạng tủ đứng cao cấp",
+          "Lắp đặt nhanh – plug & play",
+          "Phù hợp biệt thự, nhà phố lớn"
+        ],
+        "use": "Biệt thự, hệ Hybrid 8–15 kWp"
+      },
+      "asset": "src/assets/real/vat_tu/Pylontech Fidus Plus 16 kWh.jpg",
+      "alt": "Pylontech Fidus Plus 16 kWh",
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.pylontechModels.4",
+      "section": "Catalog",
+      "group": "pylontechModels",
+      "title": "Pylontech Force H1",
+      "fields": {
+        "name": "Pylontech Force H1",
+        "cap": "3.55 – 17.76 kWh",
+        "volt": "High Voltage",
+        "chem": "LiFePO4",
+        "cycle": "≥6.000 chu kỳ",
+        "pros": [
+          "Điện áp cao, hiệu suất tốt",
+          "Modular dễ mở rộng",
+          "Tích hợp BMS thông minh"
+        ],
+        "use": "Inverter HV: Sungrow, GoodWe"
+      },
+      "asset": "src/assets/real/vat_tu/Pylontech Force H1.jpg",
+      "alt": "Pylontech Force H1",
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.pylontechModels.5",
+      "section": "Catalog",
+      "group": "pylontechModels",
+      "title": "Pylontech Force H2",
+      "fields": {
+        "name": "Pylontech Force H2",
+        "cap": "7.1 – 24.86 kWh",
+        "volt": "High Voltage",
+        "chem": "LiFePO4",
+        "cycle": "≥6.000 chu kỳ",
+        "pros": [
+          "HV thế hệ mới",
+          "Modular, dung lượng linh hoạt",
+          "Hiệu suất sạc/xả >95%"
+        ],
+        "use": "Hệ 10–25 kWh cao cấp"
+      },
+      "asset": "src/assets/real/vat_tu/Pylontech Force H2.jpg",
+      "alt": "Pylontech Force H2",
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.pylontechModels.6",
+      "section": "Catalog",
+      "group": "pylontechModels",
+      "title": "Pylontech Force H3",
+      "fields": {
+        "name": "Pylontech Force H3",
+        "cap": "10.65 – 28.4 kWh",
+        "volt": "High Voltage",
+        "chem": "LiFePO4",
+        "cycle": "≥6.000 chu kỳ",
+        "pros": [
+          "Dòng cao cấp nhất Pylontech",
+          "Thiết kế hiện đại, gọn",
+          "Tương thích inverter HV mới nhất"
+        ],
+        "use": "Biệt thự lớn, doanh nghiệp nhỏ"
+      },
+      "asset": "src/assets/real/vat_tu/Pylontech Force H3.jpg",
+      "alt": "Pylontech Force H3",
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Catalog.pylonCompare.1",
+      "section": "Catalog",
+      "group": "pylonCompare",
+      "title": "Pylontech",
+      "fields": {
+        "brand": "Pylontech",
+        "chem": "LiFePO4",
+        "cycle": "6.000+",
+        "stab": "★★★★★",
+        "expand": "Rất tốt",
+        "compat": "Rộng nhất",
+        "warranty": "10 năm",
+        "price": "Trung – cao",
+        "overall": "★★★★★"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.pylonCompare.2",
+      "section": "Catalog",
+      "group": "pylonCompare",
+      "title": "Huawei Luna",
+      "fields": {
+        "brand": "Huawei Luna",
+        "chem": "LiFePO4",
+        "cycle": "6.000",
+        "stab": "★★★★★",
+        "expand": "Tốt (chỉ Huawei)",
+        "compat": "Chỉ Huawei",
+        "warranty": "10 năm",
+        "price": "Cao",
+        "overall": "★★★★★"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.pylonCompare.3",
+      "section": "Catalog",
+      "group": "pylonCompare",
+      "title": "BYD",
+      "fields": {
+        "brand": "BYD",
+        "chem": "LiFePO4",
+        "cycle": "6.000",
+        "stab": "★★★★★",
+        "expand": "Tốt",
+        "compat": "Rộng (HV)",
+        "warranty": "10 năm",
+        "price": "Cao",
+        "overall": "★★★★½"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.pylonCompare.4",
+      "section": "Catalog",
+      "group": "pylonCompare",
+      "title": "Dyness",
+      "fields": {
+        "brand": "Dyness",
+        "chem": "LiFePO4",
+        "cycle": "6.000",
+        "stab": "★★★★",
+        "expand": "Tốt",
+        "compat": "Rộng",
+        "warranty": "10 năm",
+        "price": "Trung",
+        "overall": "★★★★"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.pylonCompare.5",
+      "section": "Catalog",
+      "group": "pylonCompare",
+      "title": "Zetara",
+      "fields": {
+        "brand": "Zetara",
+        "chem": "LiFePO4",
+        "cycle": "6.000",
+        "stab": "★★★★",
+        "expand": "Khá",
+        "compat": "Trung bình",
+        "warranty": "10 năm",
+        "price": "Thấp – trung",
+        "overall": "★★★½"
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.pylonCompare.6",
+      "section": "Catalog",
+      "group": "pylonCompare",
+      "title": "ZETATECH",
+      "fields": {
+        "brand": "ZETATECH",
+        "chem": "LiFePO4",
+        "cycle": "5.000+",
+        "stab": "★★★½",
+        "expand": "Khá",
+        "compat": "Hạn chế",
+        "warranty": "5-10 năm",
+        "price": "Thấp",
+        "overall": "★★★"
+      },
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Catalog.acdc.1",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "MCCB",
+      "fields": {
+        "name": "MCCB",
+        "desc": "Aptomat tổng bảo vệ quá tải, ngắn mạch toàn hệ"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.acdc.2",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "MCB",
+      "fields": {
+        "name": "MCB",
+        "desc": "Aptomat nhánh bảo vệ từng tải, từng chuỗi"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.acdc.3",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "SPD AC",
+      "fields": {
+        "name": "SPD AC",
+        "desc": "Chống sét lan truyền phía AC – bảo vệ inverter"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.acdc.4",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "SPD DC",
+      "fields": {
+        "name": "SPD DC",
+        "desc": "Chống sét DC – bảo vệ chuỗi pin và inverter"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.acdc.5",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "ATS",
+      "fields": {
+        "name": "ATS",
+        "desc": "Tự động chuyển nguồn lưới ↔ inverter khi mất điện"
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.acdc.6",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "Cầu chì DC",
+      "fields": {
+        "name": "Cầu chì DC",
+        "desc": "Bảo vệ dòng ngắn mạch chuỗi tấm pin"
+      },
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Catalog.acdc.7",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "Contactor",
+      "fields": {
+        "name": "Contactor",
+        "desc": "Đóng/cắt tải công suất lớn theo logic điều khiển"
+      },
+      "base": 6,
+      "position": 6
+    },
+    {
+      "id": "Catalog.acdc.8",
+      "section": "Catalog",
+      "group": "acdc",
+      "title": "Đồng hồ đo điện",
+      "fields": {
+        "name": "Đồng hồ đo điện",
+        "desc": "Smart meter đo sản lượng, công suất phát/tiêu thụ"
+      },
+      "base": 7,
+      "position": 7
+    },
+    {
+      "id": "Catalog.ground.1",
+      "section": "Catalog",
+      "group": "ground",
+      "title": "Kim thu sét",
+      "fields": {
+        "name": "Kim thu sét",
+        "desc": "Thu sét đánh thẳng, dẫn dòng xuống đất an toàn"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.ground.2",
+      "section": "Catalog",
+      "group": "ground",
+      "title": "Cọc tiếp địa",
+      "fields": {
+        "name": "Cọc tiếp địa",
+        "desc": "Cọc đồng/mạ đồng đóng sâu, giảm điện trở đất < 10Ω"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.ground.3",
+      "section": "Catalog",
+      "group": "ground",
+      "title": "Dây đồng trần",
+      "fields": {
+        "name": "Dây đồng trần",
+        "desc": "Liên kết hệ tiếp địa, kim thu sét và tủ điện"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.ground.4",
+      "section": "Catalog",
+      "group": "ground",
+      "title": "Hộp kiểm tra điện trở đất",
+      "fields": {
+        "name": "Hộp kiểm tra điện trở đất",
+        "desc": "Đo kiểm định kỳ điện trở tiếp địa hệ thống"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.cables.1",
+      "section": "Catalog",
+      "group": "cables",
+      "title": "Dây DC 4mm²",
+      "fields": {
+        "name": "Dây DC 4mm²",
+        "desc": "Đấu chuỗi tấm pin tới combiner / inverter"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.cables.2",
+      "section": "Catalog",
+      "group": "cables",
+      "title": "Dây DC 6mm²",
+      "fields": {
+        "name": "Dây DC 6mm²",
+        "desc": "Dòng cao, hệ công suất lớn / khoảng cách xa"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.cables.3",
+      "section": "Catalog",
+      "group": "cables",
+      "title": "Dây AC",
+      "fields": {
+        "name": "Dây AC",
+        "desc": "Từ inverter về tủ điện AC và lưới điện"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.cables.4",
+      "section": "Catalog",
+      "group": "cables",
+      "title": "Dây tiếp địa",
+      "fields": {
+        "name": "Dây tiếp địa",
+        "desc": "Liên kết khung giá đỡ, vỏ inverter, tủ điện"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.cableBrands.1",
+      "section": "Catalog",
+      "group": "cableBrands",
+      "title": "Cadivi",
+      "fields": {
+        "value": "Cadivi"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.cableBrands.2",
+      "section": "Catalog",
+      "group": "cableBrands",
+      "title": "LS Vina",
+      "fields": {
+        "value": "LS Vina"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.cableBrands.3",
+      "section": "Catalog",
+      "group": "cableBrands",
+      "title": "Lion",
+      "fields": {
+        "value": "Lion"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.cableBrands.4",
+      "section": "Catalog",
+      "group": "cableBrands",
+      "title": "Goldcup",
+      "fields": {
+        "value": "Goldcup"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.racking.1",
+      "section": "Catalog",
+      "group": "racking",
+      "title": "Rail nhôm",
+      "fields": {
+        "name": "Rail nhôm",
+        "desc": "Thanh ray nhôm anode chịu lực, chống ăn mòn"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.racking.2",
+      "section": "Catalog",
+      "group": "racking",
+      "title": "Kẹp giữa",
+      "fields": {
+        "name": "Kẹp giữa",
+        "desc": "Cố định 2 tấm pin liền kề trên rail"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.racking.3",
+      "section": "Catalog",
+      "group": "racking",
+      "title": "Kẹp biên",
+      "fields": {
+        "name": "Kẹp biên",
+        "desc": "Cố định tấm pin ngoài cùng của dãy"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.racking.4",
+      "section": "Catalog",
+      "group": "racking",
+      "title": "Bulong inox 304",
+      "fields": {
+        "name": "Bulong inox 304",
+        "desc": "Chống gỉ sét, độ bền cơ học cao"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.racking.5",
+      "section": "Catalog",
+      "group": "racking",
+      "title": "Chân L",
+      "fields": {
+        "name": "Chân L",
+        "desc": "Bắt rail vào mái tôn / mái ngói nghiêng"
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.racking.6",
+      "section": "Catalog",
+      "group": "racking",
+      "title": "Chân U",
+      "fields": {
+        "name": "Chân U",
+        "desc": "Khung tam giác / nâng cao góc nghiêng tối ưu"
+      },
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Catalog.accessories.1",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Ống ruột gà",
+      "fields": {
+        "value": "Ống ruột gà"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.accessories.2",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Máng cáp",
+      "fields": {
+        "value": "Máng cáp"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.accessories.3",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Dây rút UV",
+      "fields": {
+        "value": "Dây rút UV"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.accessories.4",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Đầu cos",
+      "fields": {
+        "value": "Đầu cos"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.accessories.5",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Tem cảnh báo",
+      "fields": {
+        "value": "Tem cảnh báo"
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.accessories.6",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Co nhiệt",
+      "fields": {
+        "value": "Co nhiệt"
+      },
+      "base": 5,
+      "position": 5
+    },
+    {
+      "id": "Catalog.accessories.7",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Băng keo điện",
+      "fields": {
+        "value": "Băng keo điện"
+      },
+      "base": 6,
+      "position": 6
+    },
+    {
+      "id": "Catalog.accessories.8",
+      "section": "Catalog",
+      "group": "accessories",
+      "title": "Nẹp cáp",
+      "fields": {
+        "value": "Nẹp cáp"
+      },
+      "base": 7,
+      "position": 7
+    },
+    {
+      "id": "Catalog.smart.1",
+      "section": "Catalog",
+      "group": "smart",
+      "title": "Smart Meter",
+      "fields": {
+        "name": "Smart Meter",
+        "desc": "Đo sản lượng, phát/tiêu thụ thời gian thực"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.smart.2",
+      "section": "Catalog",
+      "group": "smart",
+      "title": "Data Logger",
+      "fields": {
+        "name": "Data Logger",
+        "desc": "Ghi log dữ liệu, truyền lên cloud"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.smart.3",
+      "section": "Catalog",
+      "group": "smart",
+      "title": "WiFi Dongle",
+      "fields": {
+        "name": "WiFi Dongle",
+        "desc": "Kết nối inverter với app điện thoại"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.smart.4",
+      "section": "Catalog",
+      "group": "smart",
+      "title": "RS485 Converter",
+      "fields": {
+        "name": "RS485 Converter",
+        "desc": "Truyền thông inverter ↔ BMS pin lưu trữ"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.smart.5",
+      "section": "Catalog",
+      "group": "smart",
+      "title": "Bộ giám sát từ xa",
+      "fields": {
+        "name": "Bộ giám sát từ xa",
+        "desc": "Cảnh báo sự cố, theo dõi qua app 24/7"
+      },
+      "base": 4,
+      "position": 4
+    },
+    {
+      "id": "Catalog.solutions.1",
+      "section": "Catalog",
+      "group": "solutions",
+      "title": "Hệ tiết kiệm On-grid",
+      "fields": {
+        "tag": "Tiết kiệm",
+        "title": "Hệ tiết kiệm On-grid",
+        "desc": "JA Solar 550W + Solis 5kW – giảm 70-90% hoá đơn điện"
+      },
+      "base": 0,
+      "position": 0
+    },
+    {
+      "id": "Catalog.solutions.2",
+      "section": "Catalog",
+      "group": "solutions",
+      "title": "Hệ Hybrid phổ biến",
+      "fields": {
+        "tag": "Hybrid",
+        "title": "Hệ Hybrid phổ biến",
+        "desc": "SolaX X1 5kW + Pylontech US5000 (4.8 kWh) – backup mất điện"
+      },
+      "base": 1,
+      "position": 1
+    },
+    {
+      "id": "Catalog.solutions.3",
+      "section": "Catalog",
+      "group": "solutions",
+      "title": "Hybrid + Pylontech Fidus Plus 16 kWh",
+      "fields": {
+        "tag": "Cao cấp",
+        "title": "Hybrid + Pylontech Fidus Plus 16 kWh",
+        "desc": "SolaX/Deye 8kW + Fidus Plus – biệt thự, nhà phố lớn"
+      },
+      "base": 2,
+      "position": 2
+    },
+    {
+      "id": "Catalog.solutions.4",
+      "section": "Catalog",
+      "group": "solutions",
+      "title": "Huawei + Pylontech Force H3",
+      "fields": {
+        "tag": "Premium",
+        "title": "Huawei + Pylontech Force H3",
+        "desc": "Huawei SUN2000 + Force H3 – hiệu suất & thẩm mỹ tối đa"
+      },
+      "base": 3,
+      "position": 3
+    },
+    {
+      "id": "Catalog.featured.all-in-one",
+      "section": "Catalog",
+      "group": "featured",
+      "title": "Pylontech All-in-one",
+      "fields": {},
+      "asset": "src/assets/real/vat_tu/Biến tần Hybrid Pylontech All-in-one.png",
+      "alt": "Biến tần Pylontech Hybrid All-in-one",
+      "position": 0
+    },
+    {
+      "id": "Catalog.featured.mc4",
+      "section": "Catalog",
+      "group": "featured",
+      "title": "Đầu nối MC4",
+      "fields": {},
+      "asset": "src/assets/real/vat_tu/Đầu nối MC4 chính hãng.jpg",
+      "alt": "Đầu nối MC4 IP68",
+      "position": 0
+    },
+    {
+      "id": "Catalog.copy",
+      "section": "Catalog",
+      "group": "copy",
+      "title": "Văn bản và nhãn",
+      "fields": {
+        "text01": " Catalogue Solar Win 2026",
+        "text02": "Danh mục ",
+        "text03": "vật tư điện mặt trời",
+        "text04": "Toàn bộ thiết bị – linh kiện chính hãng Solar Win đang phân phối & thi công: tấm pin Tier 1, inverter Hybrid, pin lưu trữ ",
+        "text05": "Pylontech",
+        "text06": ", tủ điện AC/DC, khung giá đỡ, hệ tiếp địa & phụ kiện giám sát thông minh.",
+        "text07": " Xem Pylontech",
+        "eyebrow01": "01 — Tấm pin",
+        "title01": "Tấm pin năng lượng mặt trời",
+        "desc01": "So sánh trực quan 5 thương hiệu hàng đầu thế giới đang được Solar Win lắp đặt.",
+        "text08": "Công suất:",
+        "text09": "Hiệu suất:",
+        "text10": "Công nghệ Cell:",
+        "text11": "Ưu điểm: ",
+        "text12": "Nhược điểm: ",
+        "text13": "Bảo hành: ",
+        "text14": "Liên hệ tư vấn",
+        "eyebrow02": "02 — Inverter",
+        "title02": "Biến tần On-grid & Hybrid",
+        "desc02": "6 thương hiệu inverter Solar Win tin dùng cho hộ gia đình và doanh nghiệp.",
+        "text15": "Featured · Pylontech",
+        "text16": "Biến tần Hybrid Pylontech All-in-one",
+        "text17": "Giải pháp tích hợp inverter Hybrid + BMS pin lưu trữ trong một thiết bị duy nhất – thiết kế gọn, lắp đặt nhanh, tối ưu cho hộ gia đình và biệt thự hiện đại.",
+        "text18": "Công suất",
+        "text19": "5 – 12 kW",
+        "text20": "Hiệu suất",
+        "text21": "Bảo hành",
+        "text22": "10 năm",
+        "text23": "Chuẩn pin",
+        "text24": "LiFePO4",
+        "text25": "All-in-one",
+        "text26": "Hybrid",
+        "text27": "EPS backup",
+        "text28": "Inverter",
+        "text29": "Công suất:",
+        "text30": "Hiệu suất:",
+        "text31": "Ưu điểm: ",
+        "text32": "Nhược điểm: ",
+        "text33": "Bảo hành: ",
+        "text34": "Liên hệ tư vấn",
+        "text35": " Sản phẩm chủ lực Solar Win",
+        "text36": "Pin lưu trữ ",
+        "text37": "Pylontech",
+        "text38": "Pylontech là thương hiệu pin Lithium ",
+        "text39": "LiFePO4",
+        "text40": " hàng đầu thế giới — độ ổn định cao, tuổi thọ ",
+        "text41": "6.000+ chu kỳ",
+        "text42": ", tương thích rộng nhất với mọi inverter Hybrid, được sử dụng trong hàng triệu hệ thống điện mặt trời toàn cầu.",
+        "text43": "Dung lượng",
+        "text44": "Điện áp",
+        "text45": "Hoá học",
+        "text46": "Chu kỳ",
+        "text47": "Ứng dụng:",
+        "text48": "So sánh Pylontech với các thương hiệu khác",
+        "eyebrow03": "04 — Tủ điện",
+        "title03": "Tủ điện AC/DC & thiết bị bảo vệ",
+        "desc03": "Đảm bảo an toàn cho toàn bộ hệ thống, inverter và pin lưu trữ.",
+        "eyebrow04": "05 — Tiếp địa & chống sét",
+        "title04": "Hệ thống tiếp địa và chống sét",
+        "desc04": "Bảo vệ inverter, pin lưu trữ và tài sản khỏi sét đánh & dòng rò.",
+        "eyebrow05": "06 — Đầu nối",
+        "title05": "Đầu nối MC4 chính hãng",
+        "desc05": "",
+        "text49": " MC4 chính hãng, chuẩn quốc tế",
+        "text50": " Chuẩn chống nước",
+        "text51": "IP68",
+        "text52": " – ngâm nước vẫn an toàn",
+        "text53": " Chịu UV – không lão hoá ngoài trời 25+ năm",
+        "text54": " Kết nối nhanh, tiếp xúc thấp – giảm tổn hao",
+        "eyebrow06": "07 — Dây cáp",
+        "title06": "Dây cáp điện mặt trời chuyên dụng",
+        "desc06": "",
+        "text55": "Thương hiệu Solar Win sử dụng:",
+        "eyebrow07": "08 — Khung giá đỡ",
+        "title07": "Hệ khung giá đỡ nhôm – inox",
+        "desc07": "Chịu lực, chống ăn mòn, tuổi thọ 25+ năm.",
+        "eyebrow08": "09 — Vật tư phụ",
+        "title08": "Vật tư phụ thi công",
+        "desc08": "",
+        "eyebrow09": "10 — Giám sát & Smart Home",
+        "title09": "Phụ kiện giám sát thông minh",
+        "desc09": "Theo dõi sản lượng, cảnh báo sự cố 24/7 trên điện thoại.",
+        "text56": "Giải pháp đề xuất Solar Win",
+        "text57": "Bốn cấu hình tiêu chuẩn cho mọi nhu cầu – từ tiết kiệm điện đến biệt thự cao cấp.",
+        "text58": " Nhận báo giá",
+        "text59": " Tư vấn miễn phí",
+        "text60": " Kỹ thuật Solar Win"
+      },
+      "position": 0
+    },
+    {
+      "id": "Settings.business",
+      "section": "Settings",
+      "group": "business",
+      "title": "Thông tin liên hệ và mạng xã hội",
+      "fields": {
+        "phonePrimary": "0868888826",
+        "phonePrimaryLabel": "0868 888 826",
+        "phoneSecondary": "0972545686",
+        "phoneSecondaryLabel": "0972 545 686",
+        "email": "info@solarwin.vn",
+        "facebook": "https://www.facebook.com/DienmattroiSolarwin.vn",
+        "address": "Đường/72m Vòng xuyến, Vinh Hưng, Nghệ An 43000, Việt Nam",
+        "streetAddress": "Đường/72m Vòng xuyến, Vinh Hưng",
+        "hours": "T2 – CN: 7:30 – 21:00"
+      },
+      "position": 0
+    },
+    {
+      "id": "Home.seo",
+      "section": "Home",
+      "group": "seo",
+      "title": "Tiêu đề và mô tả tìm kiếm",
+      "fields": {
+        "title": "Solar Win – Điện mặt trời Nghệ An | Tiết kiệm 90% tiền điện",
+        "description": "Solar Win – Chuyên lắp đặt điện mặt trời tại Vinh, Nghệ An. Hệ thống hộ gia đình, doanh nghiệp, pin lưu trữ, inverter hybrid, trạm sạc xe điện. Báo giá miễn phí.",
+        "keywords": "điện mặt trời Nghệ An, lắp điện mặt trời Vinh, pin lưu trữ điện, inverter hybrid, điện mặt trời hộ gia đình, điện mặt trời doanh nghiệp, trạm sạc xe điện",
+        "og_title": "Solar Win – Điện mặt trời Nghệ An | Tiết kiệm 90% tiền điện",
+        "og_description": "Tư vấn, thiết kế, thi công hệ thống điện năng lượng mặt trời chính hãng. Bảo hành dài hạn."
+      },
+      "position": 0
+    },
+    {
+      "id": "Catalog.seo",
+      "section": "Catalog",
+      "group": "seo",
+      "title": "Tiêu đề và mô tả tìm kiếm",
+      "fields": {
+        "title": "Danh mục vật tư điện mặt trời – Solar Win | Pylontech, SolaX, JA Solar",
+        "description": "Catalogue đầy đủ vật tư điện năng lượng mặt trời: tấm pin JA Solar/LONGi/Jinko, inverter SolaX/Huawei/Solis, pin lưu trữ Pylontech US3000C, US5000, Fidus Plus 16kWh, Force H1/H2/H3, tủ điện AC/DC, MC4, khung giá đỡ.",
+        "og_title": "Danh mục vật tư điện mặt trời – Solar Win",
+        "og_description": "Pylontech – Sản phẩm chủ lực Solar Win. Catalogue vật tư đầy đủ, chính hãng."
+      },
+      "position": 0
+    }
+  ],
+  "assets": [
+    "src/assets/hero-solar.jpg",
+    "src/assets/real/mai_nha_pho.jpg",
+    "src/assets/real/Nhà xưởng may mặc Hoàng Gia.png",
+    "src/assets/real/lapdattraiga.jpg",
+    "src/assets/real/z7910630825600_3eec94885632d4568239b97536fedb0a.jpg",
+    "src/assets/real/Mái canopy solar – HT Hotel.jpg",
+    "src/assets/real/z7910630825704_a4f39c31b93124a61be6787d47c4e478.jpg",
+    "src/assets/real/Hybrid AUXSOL + Lithium Valley.png",
+    "src/assets/real/SolaX + 2 Pin Pylontech song song.jpg",
+    "src/assets/real/ht_hotel_cf.jpg",
+    "src/assets/real/SolaX Hybrid + SIGEN.jpg",
+    "src/assets/real/Hệ Hybrid Lithium Valley.png",
+    "src/assets/real/Inverter SolaX 5kW.jpg",
+    "src/assets/real/Combo SIGEN.jpg",
+    "src/assets/real/Kỹ thuật Solar Win bàn giao.jpg",
+    "src/assets/real/Giao Pylontech Fidus Battery.jpg",
+    "src/assets/real/Dau-noi-MC4-dien-nang-luong-mat-troi-la-gi.jpg",
+    "src/assets/real/vat_tu/JA Solar.webp",
+    "src/assets/real/vat_tu/LONGi Solar.webp",
+    "src/assets/real/vat_tu/Jinko Solar.webp",
+    "src/assets/real/vat_tu/Trina Solar.webp",
+    "src/assets/real/vat_tu/Canadian Solar.webp",
+    "src/assets/real/vat_tu/Solis.webp",
+    "src/assets/real/vat_tu/Huawei biến tần.jpg",
+    "src/assets/real/vat_tu/SolaX.png",
+    "src/assets/real/vat_tu/Sungrow.png",
+    "src/assets/real/vat_tu/Growatt.jpg",
+    "src/assets/real/vat_tu/Deye.jpg",
+    "src/assets/real/vat_tu/Pylontech US3000C.jpg",
+    "src/assets/real/vat_tu/Pylontech US5000C.jpg",
+    "src/assets/real/vat_tu/Pylontech Fidus Plus 16 kWh.jpg",
+    "src/assets/real/vat_tu/Pylontech Force H1.jpg",
+    "src/assets/real/vat_tu/Pylontech Force H2.jpg",
+    "src/assets/real/vat_tu/Pylontech Force H3.jpg",
+    "src/assets/real/vat_tu/Biến tần Hybrid Pylontech All-in-one.png",
+    "src/assets/real/vat_tu/Đầu nối MC4 chính hãng.jpg"
+  ]
+}

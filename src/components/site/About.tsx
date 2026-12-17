@@ -1,6 +1,7 @@
+import { useSiteContent } from "@/lib/content/site";
 import { Wallet, Zap, Leaf, Building2, TrendingUp } from "lucide-react";
 
-const benefits = [
+const base_benefits = [
   {
     icon: Wallet,
     title: "Tiết kiệm chi phí",
@@ -29,29 +30,43 @@ const benefits = [
 ];
 
 export function About() {
+  const cms = useSiteContent("About");
+  const benefits = cms.list("benefits", base_benefits);
   return (
     <section id="about" className="py-20 lg:py-28 bg-background">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div>
             <span className="text-sm font-semibold text-primary uppercase tracking-wider">
-              Về Solar Win
+              {cms.text("text01", "Về Solar Win")}
             </span>
             <h2 className="mt-3 text-3xl lg:text-5xl font-bold leading-tight">
-              Đối tác tin cậy của{" "}
-              <span className="text-gradient-sun">hàng nghìn gia đình Việt</span>
+              {cms.text("text02", "Đối tác tin cậy của")}{" "}
+              <span className="text-gradient-sun">
+                {cms.text("text03", "hàng nghìn gia đình Việt")}
+              </span>
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              <strong className="text-foreground">Solar Win</strong> là đơn vị chuyên tư vấn và thi
-              công điện năng lượng mặt trời tại{" "}
-              <strong className="text-foreground">Vinh – Nghệ An</strong> và các tỉnh lân cận. Chúng
-              tôi cam kết sản phẩm chính hãng, thi công đúng tiêu chuẩn kỹ thuật, bảo hành dài hạn
-              và hỗ trợ kỹ thuật trọn đời.
+              <strong className="text-foreground">{cms.text("text04", "Solar Win")}</strong>
+              {cms.text(
+                "text05",
+                " là đơn vị chuyên tư vấn và thi công điện năng lượng mặt trời tại",
+              )}{" "}
+              <strong className="text-foreground">{cms.text("text06", "Vinh – Nghệ An")}</strong>
+              {cms.text(
+                "text07",
+                " và các tỉnh lân cận. Chúng tôi cam kết sản phẩm chính hãng, thi công đúng tiêu chuẩn kỹ thuật, bảo hành dài hạn và hỗ trợ kỹ thuật trọn đời.",
+              )}
             </p>
             <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-              Với phương châm <em className="text-primary font-semibold">"Dựng xây tổ ấm Việt"</em>,
-              mỗi công trình của Solar Win là một cam kết về chất lượng, an toàn và hiệu quả lâu
-              dài.
+              {cms.text("text08", "Với phương châm ")}
+              <em className="text-primary font-semibold">
+                {cms.text("text09", '"Dựng xây tổ ấm Việt"')}
+              </em>
+              {cms.text(
+                "text10",
+                ", mỗi công trình của Solar Win là một cam kết về chất lượng, an toàn và hiệu quả lâu dài.",
+              )}
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
