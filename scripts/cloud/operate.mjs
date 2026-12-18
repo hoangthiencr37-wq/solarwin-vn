@@ -1,4 +1,6 @@
-import { spawnSync } from "node:child_process";
+import { execFile, spawnSync } from "node:child_process";
+import { promisify } from "node:util";
+const execFileAsync = promisify(execFile);
 import { mkdir, mkdtemp, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { createHash, randomUUID } from "node:crypto";
 import path from "node:path";
@@ -31,11 +33,14 @@ if (!commands.includes(action) || !["staging", "production"].includes(target)) {
 }
 const offline = action === "dry-run";
 const localOnly = offline || action === "plan";
+const hasAuth =
+  Boolean(process.env.CLOUDFLARE_API_TOKEN) ||
+  (target === "staging" && process.env.SOLARWIN_ALLOW_WRANGLER_OAUTH === "1");
 if (
   !localOnly &&
   (process.env.SOLARWIN_APPROVED_TARGET !== target ||
     process.env.SOLARWIN_FREE_PLAN_CONFIRMED !== "1" ||
-    !process.env.CLOUDFLARE_API_TOKEN)
+    !hasAuth)
 )
   throw new Error(
     "Cloud operations require target-specific approval, confirmation of the Free plan, and a scoped operator token.",
@@ -77,7 +82,10 @@ function cli(args, config = selected.public, { json = false, input } = {}) {
       `Wrangler ${args.slice(0, 2).join(" ")} failed. Check the approved target and local Wrangler logs.`,
     );
   }
-  if (json) return JSON.parse(result.stdout);
+  if (json) {
+    const match = result.stdout.match(/^\s*[\[{]/m);
+    return JSON.parse(match ? result.stdout.slice(match.index) : result.stdout);
+  }
   if (!input) process.stdout.write(result.stdout);
 }
 
@@ -96,6 +104,26 @@ const readySql = `SELECT release_id,
 const mediaRows = "SELECT object_key,bytes,checksum FROM media_variants ORDER BY object_key";
 
 async function readKey(key, namespace = resource.namespaceId) {
+  if (!process.env.CLOUDFLARE_API_TOKEN && target === "staging" && process.env.SOLARWIN_ALLOW_WRANGLER_OAUTH === "1") {
+    const { stdout } = await execFileAsync(
+      process.execPath,
+      [wranglerPath, "kv", "key", "get", key, "--namespace-id", namespace, "--remote"],
+      {
+        cwd: root,
+        encoding: "buffer",
+        maxBuffer: 25 * 1024 * 1024,
+        env: {
+          ...process.env,
+          CLOUDFLARE_ACCOUNT_ID: targets.accountId,
+          WRANGLER_SEND_METRICS: "false",
+          WRANGLER_HIDE_BANNER: "true",
+          WRANGLER_LOG: "none",
+          CI: "1",
+        },
+      },
+    );
+    return Buffer.from(stdout);
+  }
   const response = await fetch(
     `https://api.cloudflare.com/client/v4/accounts/${targets.accountId}/storage/kv/namespaces/${namespace}/values/${encodeURIComponent(key)}`,
     {

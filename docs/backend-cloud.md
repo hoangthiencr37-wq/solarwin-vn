@@ -45,7 +45,7 @@ flowchart LR
 2. Cấu hình Access app riêng cho từng hostname Admin và audience tương ứng. Dùng policy theo danh tính công ty bắt buộc MFA, khóa đường đăng ký và giới hạn phiên. Thêm tài khoản trong Admin chỉ cấp quyền ở D1, người đó vẫn cần được Access cho phép. Khi nghỉ việc, khóa trong Admin và thu hồi phiên hoặc quyền bên IdP/Access.
 3. Tạo widget Turnstile Free riêng. Widget Staging dùng bởi ứng dụng Local nên cần hostname `127.0.0.1`. Widget Production dùng `solarwin.com.vn`. Xác nhận action `quote-request` và hostname thực tế nhận từ Siteverify. Secret sử dụng Worker secrets.
 4. Sao chép [mẫu thông tin tài nguyên](../workers/cloud-targets.example.json) thành `.wrangler/cloud-targets.json`. Điền account ID, D1 ID, KV ID, issuer và audience. Hai Workers của một môi trường chia sẻ đúng một cặp D1/KV. Công cụ kiểm tra ID và chỉ thiết lập các hostname cố định của môi trường đã chọn. Custom domains của Worker được gắn khi lệnh deploy được duyệt chạy. DNS của website Pages phải giữ nguyên.
-5. Cấp token Cloudflare theo quyền cần dùng. Tách operator triển khai Worker và thao tác domain với operator chỉ đọc backup khi có thể. Token qua biến môi trường, giữ secret trong kho mật khẩu công ty. Đặt `SOLARWIN_APPROVED_TARGET` trùng tên môi trường và `SOLARWIN_FREE_PLAN_CONFIRMED=1` sau khi duyệt và xác nhận gói.
+5. Cấp token Cloudflare theo quyền cần dùng. Tách operator triển khai Worker và thao tác domain với operator chỉ đọc backup khi có thể. Token qua biến môi trường (`CLOUDFLARE_API_TOKEN`), giữ secret trong kho mật khẩu công ty. Riêng môi trường `staging` có thể dùng phiên OAuth từ `npx wrangler login` khi đặt rõ `SOLARWIN_ALLOW_WRANGLER_OAUTH=1` (môi trường `production` vẫn bắt buộc `CLOUDFLARE_API_TOKEN`). Đặt `SOLARWIN_APPROVED_TARGET` trùng tên môi trường và `SOLARWIN_FREE_PLAN_CONFIRMED=1` sau khi duyệt và xác nhận gói.
 
 ## Lệnh kiểm tra và triển khai riêng Backend
 
@@ -78,7 +78,8 @@ Production dùng cùng quy trình với đối số `production`, chỉ sau mộ
 2. Giữ token phiên MFA trong terminal, không đưa vào biến `VITE_*`, source, log hoặc file gửi đi.
 
 ```powershell
-$env:SOLARWIN_STAGING_ACCESS_TOKEN = (& cloudflared access login https://admin-staging.solarwin.com.vn).Trim()
+cloudflared access login https://admin-staging.solarwin.com.vn
+$env:SOLARWIN_STAGING_ACCESS_TOKEN = (& cloudflared access token -app=https://admin-staging.solarwin.com.vn).Trim()
 $env:VITE_TURNSTILE_SITE_KEY = '<site key công khai của Staging>'
 npm run dev:staging
 ```
