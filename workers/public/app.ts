@@ -16,6 +16,14 @@ const quoteBody = quoteFields
   .strict();
 const refreshSeconds = 20;
 
+function allowedSiteOrigin(env: Env, origin: string | undefined) {
+  if (!origin) return false;
+  if (origin === env.SITE_ORIGIN) return true;
+  if (env.SITE_ORIGIN === "https://solarwin.com.vn" && origin === "https://www.solarwin.com.vn")
+    return true;
+  return env.ENVIRONMENT === "staging" && origin === "http://127.0.0.1:3000";
+}
+
 async function release(env: Env): Promise<ReleaseData> {
   const key = new Request(new URL("/__internal_cache/current_release", env.MEDIA_ORIGIN));
   const cached = await caches.default.match(key);
@@ -51,7 +59,7 @@ export function createPublic(verifyChallenge: Challenge) {
   app.use(
     "/v1/*",
     cors({
-      origin: (origin, c) => (origin === c.env.SITE_ORIGIN ? origin : null),
+      origin: (origin, c) => (allowedSiteOrigin(c.env, origin) ? origin : null),
       allowHeaders: ["Content-Type"],
       allowMethods: ["GET", "POST", "OPTIONS"],
       exposeHeaders: ["ETag"],
@@ -92,7 +100,7 @@ export function createPublic(verifyChallenge: Challenge) {
   });
   app.post("/v1/quote-requests", async (c) => {
     c.header("Cache-Control", "no-store");
-    if (c.req.header("Origin") !== c.env.SITE_ORIGIN) fail(403, "Nguồn gửi không hợp lệ.");
+    if (!allowedSiteOrigin(c.env, c.req.header("Origin"))) fail(403, "Nguồn gửi không hợp lệ.");
     const data = quoteBody.safeParse(await jsonBody(c, 8192));
     if (!data.success) fail(422, "Vui lòng kiểm tra lại thông tin yêu cầu báo giá.");
     const { requestKey, challenge, ...body } = data.data;

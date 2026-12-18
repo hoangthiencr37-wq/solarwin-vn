@@ -8,6 +8,8 @@ const app = createAdmin(accessIdentity);
 export default {
   fetch(request: Request, env: Env, ctx: ExecutionContext) {
     if (!remoteHost(request, env.ADMIN_ORIGIN)) return new Response(null, { status: 404 });
-    return app.fetch(request, env, ctx);
+    const { pathname } = new URL(request.url);
+    if (pathname.startsWith("/api/") || !env.ASSETS) return app.fetch(request, env, ctx);
+    return env.ASSETS.fetch(request);
   },
 };

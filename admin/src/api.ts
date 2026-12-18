@@ -1,9 +1,10 @@
 export const isLocal = import.meta.env.VITE_SOLARWIN_LOCAL === "1";
 export const isStaging = import.meta.env.VITE_SOLARWIN_STAGING === "1";
 export const siteUrl =
-  isLocal || isStaging
+  import.meta.env.VITE_SOLARWIN_SITE_URL ||
+  (isLocal || isStaging
     ? `http://127.0.0.1:${import.meta.env.VITE_SOLARWIN_SITE_PORT || "3000"}`
-    : "https://solarwin.com.vn";
+    : "https://solarwin.com.vn");
 export const thumb = (id: string, size = "thumb") => `/api/admin/media/${id}/preview/${size}`;
 
 export class ApiError extends Error {

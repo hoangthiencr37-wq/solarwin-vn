@@ -27,7 +27,7 @@ const topology = {
     api: "api-staging",
     media: "media-staging",
     admin: "admin-staging",
-    site: "http://127.0.0.1:3000",
+    site: "https://staging.solarwin.com.vn",
   },
   production: { api: "api", media: "media", admin: "admin", site: "https://solarwin.com.vn" },
 };
@@ -112,6 +112,16 @@ export function configs(target, values, { offline = false, restored = false } = 
           },
         ],
         kv_namespaces: [{ binding: "MEDIA", id: resources.namespaceId }],
+        ...(kind === "admin" && !offline
+          ? {
+              assets: {
+                directory: path.join(root, "admin", "dist"),
+                binding: "ASSETS",
+                not_found_handling: "single-page-application",
+                run_worker_first: true,
+              },
+            }
+          : {}),
       },
     ]),
   );

@@ -14,8 +14,12 @@ const Context = createContext<{ snapshot: Snapshot | null; preview: boolean }>({
 });
 export const localSite = import.meta.env.VITE_SOLARWIN_LOCAL === "1";
 const loopbackUi = localSite || import.meta.env.VITE_SOLARWIN_STAGING === "1";
-const apiOrigin = loopbackUi ? "" : "https://api.solarwin.com.vn";
-const mediaOrigin = loopbackUi ? "" : "https://media.solarwin.com.vn";
+const apiOrigin = loopbackUi
+  ? ""
+  : import.meta.env.VITE_API_ORIGIN || "https://api.solarwin.com.vn";
+const mediaOrigin = loopbackUi
+  ? ""
+  : import.meta.env.VITE_MEDIA_ORIGIN || "https://media.solarwin.com.vn";
 export const quoteEndpoint = `${apiOrigin}/v1/quote-requests`;
 const missingImage = "/image-unavailable.svg";
 

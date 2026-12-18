@@ -34,8 +34,7 @@ if (!commands.includes(action) || !["staging", "production"].includes(target)) {
 const offline = action === "dry-run";
 const localOnly = offline || action === "plan";
 const hasAuth =
-  Boolean(process.env.CLOUDFLARE_API_TOKEN) ||
-  (target === "staging" && process.env.SOLARWIN_ALLOW_WRANGLER_OAUTH === "1");
+  Boolean(process.env.CLOUDFLARE_API_TOKEN) || process.env.SOLARWIN_ALLOW_WRANGLER_OAUTH === "1";
 if (
   !localOnly &&
   (process.env.SOLARWIN_APPROVED_TARGET !== target ||
@@ -104,7 +103,7 @@ const readySql = `SELECT release_id,
 const mediaRows = "SELECT object_key,bytes,checksum FROM media_variants ORDER BY object_key";
 
 async function readKey(key, namespace = resource.namespaceId) {
-  if (!process.env.CLOUDFLARE_API_TOKEN && target === "staging" && process.env.SOLARWIN_ALLOW_WRANGLER_OAUTH === "1") {
+  if (!process.env.CLOUDFLARE_API_TOKEN && process.env.SOLARWIN_ALLOW_WRANGLER_OAUTH === "1") {
     const { stdout } = await execFileAsync(
       process.execPath,
       [wranglerPath, "kv", "key", "get", key, "--namespace-id", namespace, "--remote"],

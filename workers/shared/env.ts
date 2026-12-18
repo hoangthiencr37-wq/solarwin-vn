@@ -11,6 +11,7 @@ export interface Env {
   TURNSTILE_SECRET?: string;
   RATE_SECRET?: string;
   ADMIN?: Fetcher;
+  ASSETS?: Fetcher;
 }
 
 export type Identity = {

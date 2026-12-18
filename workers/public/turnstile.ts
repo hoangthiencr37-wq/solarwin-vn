@@ -9,9 +9,12 @@ export async function verifyTurnstile(env: Env, token: string, ip: string, reque
   });
   if (!response.ok) return false;
   const data = await response.json<{ success: boolean; hostname: string; action: string }>();
+  const allowedHosts = [new URL(env.SITE_ORIGIN).hostname];
+  if (env.ENVIRONMENT === "staging") allowedHosts.push("127.0.0.1");
+  if (env.SITE_ORIGIN === "https://solarwin.com.vn") allowedHosts.push("www.solarwin.com.vn");
   return (
     data.success === true &&
-    data.hostname === new URL(env.SITE_ORIGIN).hostname &&
+    allowedHosts.includes(data.hostname) &&
     data.action === "quote-request"
   );
 }
